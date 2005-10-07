@@ -1,0 +1,20 @@
+#! /bin/sh /usr/share/dpatch/dpatch-run
+## 01gcc-4.0.dpatch by  <minghua@danube>
+##
+## All lines beginning with `## DP:' are a description of the patch.
+## DP: Patch from Andreas Jochens <aj@andaco.de> to fix FTBFS on amd64
+## DP: with gcc-4.0.  See bug #297975 for details.
+
+@DPATCH@
+diff -urNad scim-pinyin-0.5.0~/src/scim_pinyin_imengine_setup.cpp scim-pinyin-0.5.0/src/scim_pinyin_imengine_setup.cpp
+--- scim-pinyin-0.5.0~/src/scim_pinyin_imengine_setup.cpp	2005-01-06 07:31:00.000000000 -0600
++++ scim-pinyin-0.5.0/src/scim_pinyin_imengine_setup.cpp	2005-10-01 21:45:08.000000000 -0500
+@@ -1290,7 +1290,7 @@
+ __on_ambiguities_toggled               (GtkToggleButton *togglebutton,
+                                         gpointer         user_data)
+ {
+-    int  index = (int) user_data;
++    long  index = (long) user_data;
+ 
+     if (index >= 0 && index <= SCIM_PINYIN_AmbLast) {
+         __config_ambiguities [index] = gtk_toggle_button_get_active (togglebutton);

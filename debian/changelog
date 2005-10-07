@@ -1,0 +1,67 @@
+scim-pinyin (0.5.0-1) unstable; urgency=low
+
+  * New upstream release.  [minghua]
+    - Upstream changes name to scim-pinyin.
+  * debian/patches/10scim-plugin-module-install-dir.dpatch, debian/rules,
+    debian/install:  Building against scim 1.4, change module installation
+    directory from 1.0.0 to 1.4.0.  (Closes: #324268, #324808)  [minghua]
+  * debian/patches/{00list,01gcc-4.0.dpatch}:  Apply patch from Andreas Jochens
+    <aj@andaco.de> to fix FTBFS with gcc-4.0.  (Closes: #297975)  [minghua]
+  * debian/control, debian/{postinst,prerm}, debian/install:  This new release
+    doesn't use gconf anymore, so get rid of gconf2 dependency and related
+    scripts.  [minghua]
+  * debian/{control,rules,install,docs}:  Build scim-chinese dummy package to
+    help upgrade, rename install and docs to scim-pinyin.install and
+    scim-pinyin.docs.  [minghua]
+  * debian/control:  Upgrade to policy version 3.6.2 (no actual changes).
+    [minghua]
+  * debian/watch:  Track all new versions.  [minghua]
+  * debian/copyright:  Update FSF address.  [minghua]
+
+ -- Ming Hua <minghua@rice.edu>  Thu,  6 Oct 2005 21:28:53 -0500
+
+scim-chinese (0.4.2-2) unstable; urgency=low
+
+  * debian/{copyright,watch}:  Update upstream information.  [minghua]
+  * debian/control:  [minghua]
+    - Remove explicit dependency on scim since it's included in
+      ${shlibs:Depends}.
+    - Add scim (<< 1.1) to Depends: so that it won't be installed with scim
+      1.2.x series.  This is better than setting Conflicts:.
+    - Move Chinese TrueType font packages from Depends: to Recommends:.
+  * debian/README.Debian:  New.  Basic information about scim-chinese and tips
+    about ``pinyin with tone''.  [minghua]
+
+ -- Ming Hua <minghua@rice.edu>  Sun,  6 Feb 2005 22:20:50 -0600
+
+scim-chinese (0.4.2-1) unstable; urgency=low
+
+  * New upstream release.
+  * debian/control:  Update scim dependencies to >= 1.0.1, also updated
+    package descriptions.
+  * debian/rules, debian/patches/, debian/control:  Switch to dpatch system.
+  * debian/watch:  Add watch file for monitoring upstream releases.
+  * debian/postinst, debian/prerm:  Slight changes to postinst script
+    according to dh_gconf(1) template, and add prerm script to unregister
+    gconf schemas.
+
+ -- Ming Hua <minghua@rice.edu>  Wed, 29 Sep 2004 17:38:06 -0500
+
+scim-chinese (0.3.0-2) unstable; urgency=low
+
+  * Initial release for upload into the official Debian archive.
+  * Minor tweakings:
+     - Added Build-Depends: libgtk2.0-dev
+     - Added Depends: gconf2
+     - Added postinst to run gconftool-2, based on upstream SPEC file.
+  * NMU: Ming Hua <minghua@rice.edu> is still the maintainer.
+    I am his Debian upload sponsor.  :-)
+
+ -- Anthony Fok <foka@debian.org>  Sat, 12 Jun 2004 01:37:11 +0800
+
+scim-chinese (0.3.0-1) unstable; urgency=low
+
+  * Initial Release, based on upstream version 0.3.0.
+
+ -- Ming Hua <minghua@rice.edu>  Fri, 30 Apr 2004 14:58:29 -0500
+
