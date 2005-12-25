@@ -1,3 +1,13 @@
+scim-pinyin (0.5.0-2) unstable; urgency=low
+
+  * Make scim-pinyin Replaces scim-chinese (<< 0.5.0) to provide smooth
+    upgrade from sarge.  (Closes: #343562)
+  * Handle obsolete conffile from old scim-chinese packages properly.
+  * Build-depend on autotools-dev and use config.{guess,sub} from
+    autotools-dev unconditionally.
+
+ -- Ming Hua <minghua@rice.edu>  Sun, 25 Dec 2005 04:59:22 -0600
+
 scim-pinyin (0.5.0-1) unstable; urgency=low
 
   * New upstream release.  [minghua]

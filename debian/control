@@ -3,27 +3,28 @@ Section: utils
 Priority: optional
 Maintainer: Ming Hua <minghua@rice.edu>
 Uploaders: Osamu Aoki <osamu@debian.org>
-Build-Depends: debhelper (>= 4.0.0), dpatch, libgtk2.0-dev, libscim-dev (>= 1.4.0)
+Build-Depends: debhelper (>= 4.0.0), dpatch, autotools-dev, libgtk2.0-dev, libscim-dev (>= 1.4.0)
 Standards-Version: 3.6.2
 
 Package: scim-pinyin
 Architecture: any
 Depends: ${shlibs:Depends}, scim
 Recommends: ttf-arphic-gbsn00lp | ttf-arphic-gkai00mp, ttf-arphic-bsmi00lp | ttf-arphic-bkai00mp
-Description: Smart pinyin IM engine module for SCIM
+Replaces: scim-chinese (<< 0.5.0)
+Description: smart pinyin IM engine for SCIM platform
  SCIM (Smart Common Input Method) is an input method (IM) platform.
  .
- This package is the smart pinyin IM engine for SCIM.  It includes the
+ This package provides smart pinyin IM engine for SCIM.  It includes the
  plugin modules and the data files.  With this module you can use the
  smart pinyin input method for Chinese.
  .
- Author: James Su <suzhe@tsinghua.org.cn>
+  Homepage: http://www.scim-im.org/
  .
  For details about SCIM, please see the description of package scim.
 
 Package: scim-chinese
 Architecture: all
 Depends: scim-pinyin
-Description: Smart pinyin IM engine module for SCIM (transitional package)
+Description: smart pinyin IM engine for SCIM (transitional package)
  This is a dummy package for transition during upgrade.  You can safely
  remove this package once you have scim-pinyin installed.
