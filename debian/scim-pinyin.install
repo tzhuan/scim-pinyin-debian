@@ -1,5 +1,5 @@
-usr/lib/scim-1.0/1.4.0/IMEngine/pinyin.so
-usr/lib/scim-1.0/1.4.0/SetupUI/pinyin-imengine-setup.so
+usr/lib/scim-1.0/*/IMEngine/pinyin.so
+usr/lib/scim-1.0/*/SetupUI/pinyin-imengine-setup.so
 
 usr/share/scim/pinyin/*
 usr/share/locale/*/LC_MESSAGES/scim-pinyin.mo

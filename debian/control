@@ -3,8 +3,10 @@ Section: utils
 Priority: optional
 Maintainer: Ming Hua <minghua@rice.edu>
 Uploaders: Osamu Aoki <osamu@debian.org>
-Build-Depends: debhelper (>= 4.0.0), dpatch, autotools-dev, libgtk2.0-dev, libscim-dev (>= 1.4.0)
-Standards-Version: 3.6.2
+Build-Depends: debhelper (>= 4.0.0), dpatch, autotools-dev, libgtk2.0-dev, libscim-dev (>= 1.4.6-1)
+Standards-Version: 3.7.2.2
+XS-Vcs-Svn: svn://svn.debian.org/pkg-ime/scim-pinyin/trunk/
+XS-Vcs-Browser: http://svn.debian.org/wsvn/pkg-ime/scim-pinyin/trunk/
 
 Package: scim-pinyin
 Architecture: any

@@ -92,7 +92,7 @@ install-stamp: build-stamp
 	$(MAKE) install DESTDIR=$(CURDIR)/debian/tmp
 
 	# Clean up unnecessary static libraries for modules
-	rm debian/tmp/usr/lib/scim-1.0/1.4.0/*/*.la
+	rm debian/tmp/usr/lib/scim-1.0/*/*/*.la
 
 	# Prepare files for different packages to separate directories
 	dh_install --sourcedir=debian/tmp --fail-missing

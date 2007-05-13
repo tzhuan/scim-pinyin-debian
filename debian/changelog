@@ -1,3 +1,18 @@
+scim-pinyin (0.5.0-3) unstable; urgency=low
+
+  * Adapt to scim's $(moduledir) change:  (Closes: #422739)
+    - Bump build dependency to libscim-dev (>= 1.4.6-1).
+    - Drop 10scim-plugin-module-install-dir dpatch, no longer needed.
+    - Use /usr/lib/scim-1.0/*/ instead of /usr/lib/scim-1.0/1.4.0/ in
+      debian/rules and debian/scim-pinyin.install, so that scim-pinyin can be
+      binNMUed for the next SCIM module ABI change.
+  * Update debian/watch file to use qa.debian.org redirect URL for
+    sourceforge.net.
+  * Add XS-Vcs-Svn and XS-Vcs-Browser fields in debian/control.
+  * Upgrade to policy version 3.7.2.2, no actual changes needed.
+
+ -- Ming Hua <minghua@rice.edu>  Sun, 13 May 2007 17:54:00 -0500
+
 scim-pinyin (0.5.0-2) unstable; urgency=low
 
   * Make scim-pinyin Replaces scim-chinese (<< 0.5.0) to provide smooth
