@@ -1,3 +1,24 @@
+scim-pinyin (0.5.0-4) unstable; urgency=low
+
+  * Rewrite debian/rules, using debian/rules from scim-tables as template.
+    - Use the platform detection code recommended by autotools-dev.
+    - Remove binary-common target and separate binary-arch and binary-indep
+      targets completely.
+    - Remove all the cruft introduced by dh_make.
+  * Introduce 10_missing-header dpatch, adding missing <cstring> header in a
+    few files and fixing FTBFS with GCC 4.3.  (Closes: #441594)
+  * Use "dpkg-query -W" in scim-chinese's preinst script to check conffiles
+    instead of parsing /var/lib/dpkg/status directly.
+  * Put upstream homepage into the Homepage field of the source package
+    instead of the Description field of the binary package.
+  * Rename XS-Vcs-* fields to Vcs-* as they are officially supported now.
+  * Add "dpkg-dev (>= 1.14.6)" in build dependency, due to the above usage of
+    Homepage and Vcs-* fields.
+  * Upgrade policy version to 3.7.3.
+  * Change maintainer's email address.
+
+ -- Ming Hua <minghua-guest@users.alioth.debian.org>  Sat, 02 Feb 2008 12:05:33 -0600
+
 scim-pinyin (0.5.0-3) unstable; urgency=low
 
   * Adapt to scim's $(moduledir) change:  (Closes: #422739)
