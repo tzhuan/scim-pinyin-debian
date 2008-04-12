@@ -1,3 +1,10 @@
+scim-pinyin (0.5.0-4.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Add '20_gcc_4.3.dpatch' to fix FTBFS with GCC 4.3 (Closes: #441594)
+
+ -- Chris Lamb <chris@chris-lamb.co.uk>  Sat, 12 Apr 2008 02:07:04 +0100
+
 scim-pinyin (0.5.0-4) unstable; urgency=low
 
   * Rewrite debian/rules, using debian/rules from scim-tables as template.
