@@ -1,7 +1,7 @@
 #!/usr/bin/make -f
 #
 # debian/rules for scim-pinyin package
-# Copyright Ming Hua <minghua@rice.edu>, 2006,2007
+# Copyright (C) 2006-2008  Ming Hua <minghua@rice.edu>
 #
 # This file is distributed under the same license as scim-pinyin.
 
@@ -19,12 +19,12 @@ endif
 # for more information, see /usr/share/doc/autotools-dev/README.Debian.gz
 
 # set compiler flags, enable warning and debug
-CFLAGS += -W -g
-CXXFLAGS += -W -g
+CFLAGS = -W -g
+CXXFLAGS = -W -g
 # set optimization level
 ifeq (,$(findstring noopt,$(DEB_BUILD_OPTIONS)))
-	CFLAGS += -O
-	CXXFLAGS += -O
+	CFLAGS += -O2
+	CXXFLAGS += -O2
 else
 	CFLAGS += -O0
 	CXXFLAGS += -O0
@@ -37,7 +37,7 @@ clean-patched:
 	dh_testroot
 	rm -f build-stamp
 	# only run "make distclean" if a Makefile exists
-	[ ! -f Makefile ] || $(MAKE) distclean
+	[ ! -f Makefile ] || $(MAKE) distclean DIST_SUBDIRS='m4 src data intl po'
 	# remove existent config.{guess,sub} as we use the ones from
 	# autotools-dev package
 	rm -f config.guess config.sub
@@ -68,6 +68,7 @@ config.status: patch-stamp
 		CXXFLAGS="$(CXXFLAGS)" \
 		$(CONFFLAGS) \
 		--prefix=/usr \
+		--disable-skim-support \
 		--disable-static
 
 build: build-stamp
@@ -80,6 +81,10 @@ build-stamp: config.status
 	rm debian/tmp/usr/lib/scim-1.0/*/*/*.la
 	# distribute files to different binary packages
 	dh_install --sourcedir=debian/tmp --fail-missing
+
+	# Disable xinput.d/scim-pinyin for now.  Anthony Fok 20080727
+	#install -d $(CURDIR)/debian/scim-pinyin/etc/X11/xinit/xinput.d/
+	#install -m 644 debian/im-switch/scim-pinyin debian/scim-pinyin/etc/X11/xinit/xinput.d/
 	touch $@
 
 binary: binary-arch binary-indep

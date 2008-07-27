@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ko\n"
 "Report-Msgid-Bugs-To: James Su <suzhe@tsinghua.org.cn>\n"
-"POT-Creation-Date: 2005-01-06 14:45+0800\n"
+"POT-Creation-Date: 2005-08-07 00:00+0800\n"
 "PO-Revision-Date: 2004-08-16 04:17+0800\n"
 "Last-Translator: 김기태 <neeum@yahoo.com>\n"
 "Language-Team: Korean\n"
@@ -16,44 +16,40 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/scim_pinyin_imengine.cpp:102
+#: src/scim_pinyin_imengine.cpp:120
 msgid "The status of the current input method. Click to change it."
 msgstr "현재 입력 방법 상태 입니다 클릭으로 변경 됩니다."
 
-#: src/scim_pinyin_imengine.cpp:103
+#: src/scim_pinyin_imengine.cpp:121
 msgid "The input mode of the letters. Click to toggle between half and full."
 msgstr "현재 문자 입력 모드입니다. 클릭을 하면 전각 반각 상태를 전환해 줍니다."
 
-#: src/scim_pinyin_imengine.cpp:104
+#: src/scim_pinyin_imengine.cpp:122
 msgid "Full/Half Letter"
 msgstr "전/반각 문자"
 
-#: src/scim_pinyin_imengine.cpp:105
+#: src/scim_pinyin_imengine.cpp:123
 msgid ""
 "The input mode of the puncutations. Click to toggle between half and full."
 msgstr ""
 "현재 구두점 입력 모드 상태 입니다 클릭을 하면 전각 반각 상태를 바꿔줍니다."
 
-#: src/scim_pinyin_imengine.cpp:106
+#: src/scim_pinyin_imengine.cpp:124
 msgid "Full/Half Punct"
 msgstr "전/반각 구두점"
 
-#: src/scim_pinyin_imengine.cpp:400 src/scim_pinyin_imengine_setup.cpp:67
-msgid "Smart Pinyin"
-msgstr "똑똑한 평음"
-
-#: src/scim_pinyin_imengine.cpp:501
+#: src/scim_pinyin_imengine.cpp:550
 msgid "Copyright (C) 2002, 2003 James Su <suzhe@tsinghua.org.cn>"
 msgstr "Copyright (C) 2002, 2003 제임스 수 <suzhe@tsinghua.org.cn>"
 
-#: src/scim_pinyin_imengine.cpp:530
+#: src/scim_pinyin_imengine.cpp:579
 msgid "Hot Keys:"
 msgstr "단축키:"
 
-#: src/scim_pinyin_imengine.cpp:531 src/scim_pinyin_imengine.cpp:533
-#: src/scim_pinyin_imengine.cpp:535 src/scim_pinyin_imengine.cpp:537
-#: src/scim_pinyin_imengine.cpp:539 src/scim_pinyin_imengine.cpp:541
-#: src/scim_pinyin_imengine.cpp:543
+#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
+#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
+#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
+#: src/scim_pinyin_imengine.cpp:592
 msgid ""
 "\n"
 "\n"
@@ -63,42 +59,42 @@ msgstr ""
 "\n"
 "  "
 
-#: src/scim_pinyin_imengine.cpp:531 src/scim_pinyin_imengine.cpp:533
-#: src/scim_pinyin_imengine.cpp:535 src/scim_pinyin_imengine.cpp:537
-#: src/scim_pinyin_imengine.cpp:539 src/scim_pinyin_imengine.cpp:541
-#: src/scim_pinyin_imengine.cpp:543
+#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
+#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
+#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
+#: src/scim_pinyin_imengine.cpp:592
 msgid ":\n"
 msgstr ":\n"
 
-#: src/scim_pinyin_imengine.cpp:532
+#: src/scim_pinyin_imengine.cpp:581
 msgid "    Switch between full/half width letter mode."
 msgstr "    전간 반각 문자 모드 전환"
 
-#: src/scim_pinyin_imengine.cpp:534
+#: src/scim_pinyin_imengine.cpp:583
 msgid "    Switch between full/half width punctuation mode."
 msgstr "    전각 반각 구두점 모드 변환"
 
-#: src/scim_pinyin_imengine.cpp:536
+#: src/scim_pinyin_imengine.cpp:585
 msgid "    Switch between Simplified/Traditional Chinese mode."
 msgstr "    간체 번체 중국어 모드 변환"
 
-#: src/scim_pinyin_imengine.cpp:538
+#: src/scim_pinyin_imengine.cpp:587
 msgid "    Switch between English/Chinese mode."
 msgstr "    영어/중국으 모드 변환"
 
-#: src/scim_pinyin_imengine.cpp:540
+#: src/scim_pinyin_imengine.cpp:589
 msgid "    Page up in lookup table."
 msgstr "    미리보기 테이블 이전 페이지"
 
-#: src/scim_pinyin_imengine.cpp:542
+#: src/scim_pinyin_imengine.cpp:591
 msgid "    Page down in lookup table."
 msgstr "    미리보기 테이블 다음페이지"
 
-#: src/scim_pinyin_imengine.cpp:544
+#: src/scim_pinyin_imengine.cpp:593
 msgid "    Disable the selected user created phrase."
 msgstr "    사용자 문절 선택 끄기"
 
-#: src/scim_pinyin_imengine.cpp:545
+#: src/scim_pinyin_imengine.cpp:594
 msgid ""
 "\n"
 "\n"
@@ -109,7 +105,7 @@ msgstr ""
 "\n"
 "  Esc:\"    입력방식 재 설정.\n"
 
-#: src/scim_pinyin_imengine.cpp:547
+#: src/scim_pinyin_imengine.cpp:596
 msgid ""
 "\n"
 "\n"
@@ -125,7 +121,7 @@ msgstr ""
 "    스페이스 바를 누르거나 아무 키를 누르세요\n"
 "    글자가 입력되면 이 모드를 종료."
 
-#: src/scim_pinyin_imengine.cpp:551
+#: src/scim_pinyin_imengine.cpp:600
 #, fuzzy
 msgid ""
 "\n"
@@ -150,6 +146,10 @@ msgstr ""
 "      수학 문자가 나옵니다.\n"
 "    이 모드에 대한 정보는 다음을 참고 하세요.\n"
 "    /usr/share/scim/chinese/special_tabl"
+
+#: src/scim_pinyin_imengine_setup.cpp:67
+msgid "Smart Pinyin"
+msgstr "똑똑한 평음"
 
 #: src/scim_pinyin_imengine_setup.cpp:72
 msgid "An IMEngine Module for Chinese which utilizes pinyin input method."

@@ -27,30 +27,17 @@ AUX_DIST                = $(ac_aux_dir)/config.guess \
 EXTRA_DIST		= config.rpath mkinstalldirs  bootstrap scim-pinyin.spec
 
 ## @end 1
+
+if SCIM_PINYIN_ENABLE_SKIM_SUPPORT
+SKIM_SUBDIR=skim
+endif
+
 AUTOMAKE_OPTIONS 	= gnu
-SUBDIRS 		= m4  src data intl po
+SUBDIRS 		= m4  src data intl po $(SKIM_SUBDIR)
+
 ## @start 1
 MAINTAINERCLEANFILES 	= Makefile.in aclocal.m4 configure config.h.in $(AUX_DIST)
 
 CLEANFILES		= *.bak src/*.bak 
-
-## @end 1
-ACLOCAL			= aclocal -I $(ac_aux_dir)
-
-## @start 2
-## docdir			= $(top_builddir)/doc
-
-## html:
-##	@echo Making $@ in $(docdir)
-##	@cd $(docdir) && make $@
-
-## @end 2
-## @start 1
-##dist-hook:
-##	(cd $(distdir) && mkdir $(ac_aux_dir))
-##	for file in $(AUX_DIST); do \
-##	  cp $$file $(distdir)/$$file; \
-##	done
-## @end 1
 
 ACLOCAL_AMFLAGS = -I m4

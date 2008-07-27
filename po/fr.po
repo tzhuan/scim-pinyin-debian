@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: scim-chinese\n"
 "Report-Msgid-Bugs-To: James Su <suzhe@tsinghua.org.cn>\n"
-"POT-Creation-Date: 2005-01-06 14:45+0800\n"
+"POT-Creation-Date: 2005-08-07 00:00+0800\n"
 "PO-Revision-Date: 2004-11-06 14:08+0100\n"
 "Last-Translator: Damien Menanteau <damien.menanteau@cegetel.net>\n"
 "Language-Team: French\n"
@@ -17,47 +17,43 @@ msgstr ""
 "X-Generator: KBabel 1.9.1\n"
 "Plural-Forms:  nplurals=2; plural=(n > 1);\n"
 
-#: src/scim_pinyin_imengine.cpp:102
+#: src/scim_pinyin_imengine.cpp:120
 msgid "The status of the current input method. Click to change it."
 msgstr "Etat de la méthode de saisie courante. Cliquer pour modifier."
 
-#: src/scim_pinyin_imengine.cpp:103
+#: src/scim_pinyin_imengine.cpp:121
 msgid "The input mode of the letters. Click to toggle between half and full."
 msgstr ""
 "Le mode de saisie des lettres. Cliquer pour basculer entre partielles et "
 "entières."
 
-#: src/scim_pinyin_imengine.cpp:104
+#: src/scim_pinyin_imengine.cpp:122
 msgid "Full/Half Letter"
 msgstr "Lettres Entières/Partielles"
 
-#: src/scim_pinyin_imengine.cpp:105
+#: src/scim_pinyin_imengine.cpp:123
 msgid ""
 "The input mode of the puncutations. Click to toggle between half and full."
 msgstr ""
 "Le mode de saisie de la ponctuation. Cliquer pour basculer entre partielle "
 "et entière."
 
-#: src/scim_pinyin_imengine.cpp:106
+#: src/scim_pinyin_imengine.cpp:124
 msgid "Full/Half Punct"
 msgstr "Ponctuation Entière/Partielle"
 
-#: src/scim_pinyin_imengine.cpp:400 src/scim_pinyin_imengine_setup.cpp:67
-msgid "Smart Pinyin"
-msgstr "Smart Pinyin"
-
-#: src/scim_pinyin_imengine.cpp:501
+#: src/scim_pinyin_imengine.cpp:550
 msgid "Copyright (C) 2002, 2003 James Su <suzhe@tsinghua.org.cn>"
 msgstr "Copyright (C) 2002, 2003 James Su <suzhe@tsinghua.org.cn>"
 
-#: src/scim_pinyin_imengine.cpp:530
+#: src/scim_pinyin_imengine.cpp:579
 msgid "Hot Keys:"
 msgstr "Raccourcis :"
 
-#: src/scim_pinyin_imengine.cpp:531 src/scim_pinyin_imengine.cpp:533
-#: src/scim_pinyin_imengine.cpp:535 src/scim_pinyin_imengine.cpp:537
-#: src/scim_pinyin_imengine.cpp:539 src/scim_pinyin_imengine.cpp:541
-#: src/scim_pinyin_imengine.cpp:543
+#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
+#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
+#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
+#: src/scim_pinyin_imengine.cpp:592
 msgid ""
 "\n"
 "\n"
@@ -67,42 +63,42 @@ msgstr ""
 "\n"
 "  "
 
-#: src/scim_pinyin_imengine.cpp:531 src/scim_pinyin_imengine.cpp:533
-#: src/scim_pinyin_imengine.cpp:535 src/scim_pinyin_imengine.cpp:537
-#: src/scim_pinyin_imengine.cpp:539 src/scim_pinyin_imengine.cpp:541
-#: src/scim_pinyin_imengine.cpp:543
+#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
+#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
+#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
+#: src/scim_pinyin_imengine.cpp:592
 msgid ":\n"
 msgstr " :\n"
 
-#: src/scim_pinyin_imengine.cpp:532
+#: src/scim_pinyin_imengine.cpp:581
 msgid "    Switch between full/half width letter mode."
 msgstr "    Bascule entre lettres entières et partielles."
 
-#: src/scim_pinyin_imengine.cpp:534
+#: src/scim_pinyin_imengine.cpp:583
 msgid "    Switch between full/half width punctuation mode."
 msgstr "    Bascule entre ponctuation entière et partielle."
 
-#: src/scim_pinyin_imengine.cpp:536
+#: src/scim_pinyin_imengine.cpp:585
 msgid "    Switch between Simplified/Traditional Chinese mode."
 msgstr "    Bascule entre chinois simplifié et traditionnel."
 
-#: src/scim_pinyin_imengine.cpp:538
+#: src/scim_pinyin_imengine.cpp:587
 msgid "    Switch between English/Chinese mode."
 msgstr "    Bascule entre français et chinois."
 
-#: src/scim_pinyin_imengine.cpp:540
+#: src/scim_pinyin_imengine.cpp:589
 msgid "    Page up in lookup table."
 msgstr "    Va à la page précédente dans la table de recherche."
 
-#: src/scim_pinyin_imengine.cpp:542
+#: src/scim_pinyin_imengine.cpp:591
 msgid "    Page down in lookup table."
 msgstr "    Va à la page suivante dans la table de recherche."
 
-#: src/scim_pinyin_imengine.cpp:544
+#: src/scim_pinyin_imengine.cpp:593
 msgid "    Disable the selected user created phrase."
 msgstr "    Annule la phrase utilisateur sélectionnée."
 
-#: src/scim_pinyin_imengine.cpp:545
+#: src/scim_pinyin_imengine.cpp:594
 msgid ""
 "\n"
 "\n"
@@ -114,7 +110,7 @@ msgstr ""
 "  Echap :\n"
 "    Réinitialise la méthode de saisie.\n"
 
-#: src/scim_pinyin_imengine.cpp:547
+#: src/scim_pinyin_imengine.cpp:596
 msgid ""
 "\n"
 "\n"
@@ -131,7 +127,7 @@ msgstr ""
 "    Entrée pour valider la chaîne saisie et sortir\n"
 "    de ce mode."
 
-#: src/scim_pinyin_imengine.cpp:551
+#: src/scim_pinyin_imengine.cpp:600
 #, fuzzy
 msgid ""
 "\n"
@@ -157,6 +153,10 @@ msgstr ""
 "    Pour plus d'informations sur ce mode,\n"
 "    se référer au fichier :\n"
 "    /usr/share/scim/chinese/special_table"
+
+#: src/scim_pinyin_imengine_setup.cpp:67
+msgid "Smart Pinyin"
+msgstr "Smart Pinyin"
 
 #: src/scim_pinyin_imengine_setup.cpp:72
 msgid "An IMEngine Module for Chinese which utilizes pinyin input method."

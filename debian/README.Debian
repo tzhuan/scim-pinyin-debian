@@ -1,5 +1,5 @@
 This package scim-pinyin is a SCIM module for Pinyin input method.  Please
-see /usr/share/doc/scim/README.Debian for usage of scim.
+see /usr/share/doc/scim/README.Debian.gz for usage of scim.
 
 SCIM uses TrueType fonts for display.  Since scim-pinyin supports both
 simplified and traditional Chinese, you need to install fonts for these

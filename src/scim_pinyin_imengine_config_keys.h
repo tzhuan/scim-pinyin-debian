@@ -7,7 +7,7 @@
  * 
  * Copyright (c) 2005 James Su <suzhe@tsinghua.org.cn>
  *
- * $Id: scim_pinyin_imengine_config_keys.h,v 1.1.1.1 2005/01/06 13:31:02 suzhe Exp $
+ * $Id: scim_pinyin_imengine_config_keys.h,v 1.2 2005/08/06 15:19:01 suzhe Exp $
  */
 
 #if !defined (__SCIM_PINYIN_IMENGINE_CONFIG_KEYS_H)
@@ -61,6 +61,8 @@
 #define SCIM_CONFIG_IMENGINE_PINYIN_AMBIGUITY_InIng                  "/IMEngine/Pinyin/Ambiguity/InIng"
 #define SCIM_CONFIG_IMENGINE_PINYIN_SAVE_PERIOD                      "/IMEngine/Pinyin/SavePeriod"
 
+#define SCIM_CONFIG_IMENGINE_PINYIN_SHUANG_PIN                       "/IMEngine/Pinyin/ShuangPin"
+#define SCIM_CONFIG_IMENGINE_PINYIN_SHUANG_PIN_SCHEME                "/IMEngine/Pinyin/ShuangPinScheme"
 #endif
 /*
 vi:expandtab:ts=4:nowrap:ai

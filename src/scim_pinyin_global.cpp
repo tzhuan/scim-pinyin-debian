@@ -7,7 +7,7 @@
  * 
  * Copyright (c) 2005 James Su <suzhe@tsinghua.org.cn>
  *
- * $Id: scim_pinyin_global.cpp,v 1.1.1.1 2005/01/06 13:30:58 suzhe Exp $
+ * $Id: scim_pinyin_global.cpp,v 1.2 2005/08/06 12:06:49 suzhe Exp $
  */
 
 /*
@@ -50,7 +50,7 @@ PinyinGlobal::PinyinGlobal ()
 	  m_user_phrase_lib (NULL)
 {
 	m_custom                = new PinyinCustomSettings;
-	m_pinyin_validator      = new PinyinValidator (*m_custom);
+	m_pinyin_validator      = new PinyinValidator ();
 	m_pinyin_table          = new PinyinTable (*m_custom, m_pinyin_validator);
 	m_sys_phrase_lib        = new PinyinPhraseLib (*m_custom, m_pinyin_validator, m_pinyin_table);
 	m_user_phrase_lib       = new PinyinPhraseLib (*m_custom, m_pinyin_validator, m_pinyin_table);
@@ -148,10 +148,10 @@ PinyinGlobal::load_pinyin_table (istream &is_sys)
 	m_pinyin_table->clear ();
 
 	if (is_sys && m_pinyin_table->input (is_sys) && m_pinyin_table->size ()) {
-		m_pinyin_validator->initialize (*m_custom, m_pinyin_table);
+		m_pinyin_validator->initialize (m_pinyin_table);
 		return true;
 	}
-	m_pinyin_validator->initialize (*m_custom, NULL);
+	m_pinyin_validator->initialize (NULL);
 	return false;
 }
 
@@ -162,11 +162,11 @@ PinyinGlobal::load_pinyin_table (istream &is_sys, istream &is_user)
 
 	if (is_user && m_pinyin_table->input (is_user) && m_pinyin_table->size ()) {
 		if (is_sys && m_pinyin_table->input (is_sys)) {
-			m_pinyin_validator->initialize (*m_custom, m_pinyin_table);
+			m_pinyin_validator->initialize (m_pinyin_table);
 			return true;
 		}
 	}
-	m_pinyin_validator->initialize (*m_custom, NULL);
+	m_pinyin_validator->initialize (NULL);
 	return false;
 }
 
@@ -271,7 +271,7 @@ PinyinGlobal::update_custom_settings ()
 	m_pinyin_table->update_custom_settings (*m_custom, m_pinyin_validator);
 	m_sys_phrase_lib->update_custom_settings (*m_custom, m_pinyin_validator);
 	m_user_phrase_lib->update_custom_settings (*m_custom, m_pinyin_validator);
-	m_pinyin_validator->initialize (*m_custom, m_pinyin_table);
+	m_pinyin_validator->initialize (m_pinyin_table);
 }
 
 /*
