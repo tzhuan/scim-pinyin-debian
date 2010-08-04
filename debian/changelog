@@ -1,3 +1,10 @@
+scim-pinyin (0.5.91-1.1) unstable; urgency=low
+
+  * Non-maintainer upload.
+  * Explicitely depend on libltdl-dev (Closes: #590412).
+
+ -- Nico Golde <nion@debian.org>  Wed, 04 Aug 2010 13:43:00 +0200
+
 scim-pinyin (0.5.91-1) unstable; urgency=low
 
   [ Deng Xiyue ]
