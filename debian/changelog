@@ -1,9 +1,37 @@
+scim-pinyin (0.5.91-1.1ubuntu1) natty; urgency=low
+
+  * Merge with Debian Unstable, remaining changes:
+    - Build-depend on libskim-dev (>=1.4.4), kdelibs4-dev, skim.
+    - Build scim-skim-pinyin package and install files in it.
+    - Install /etc/X11/xinit/xinput.d/scim-pinyin.
+    - Configure with --without-arts to fix build failure.
+
+ -- Bilal Akhtar <bilalakhtar@ubuntu.com>  Wed, 03 Nov 2010 19:25:14 +0300
+
 scim-pinyin (0.5.91-1.1) unstable; urgency=low
 
   * Non-maintainer upload.
   * Explicitely depend on libltdl-dev (Closes: #590412).
 
  -- Nico Golde <nion@debian.org>  Wed, 04 Aug 2010 13:43:00 +0200
+
+scim-pinyin (0.5.91-1ubuntu2) karmic; urgency=low
+
+  * Configure with --without-arts to fix build failure. LP: #445658.
+
+ -- Matthias Klose <doko@ubuntu.com>  Sat, 10 Oct 2009 19:28:50 +0200
+
+scim-pinyin (0.5.91-1ubuntu1) jaunty; urgency=low
+
+  * Merge with Debian; remaining changes:
+    - Build-depend on libskim-dev (>=1.4.4), kdelibs4-dev, skim.
+    - debian/copyright: Updated.
+    - Do not build skim-scim-pinyin for Debian (will do so in -2).
+    - Keep Ming Hua's 10_missing-header.dpatch (#define Use_C_STRING)
+      as per upstream practice rather than "#include <cstring>".
+    - Do not install /etc/X11/xinit/xinput.d/scim-pinyin.  TBD.
+	
+ -- Matthias Klose <doko@ubuntu.com>  Thu, 27 Nov 2008 15:22:25 +0000
 
 scim-pinyin (0.5.91-1) unstable; urgency=low
 
@@ -28,34 +56,6 @@ scim-pinyin (0.5.91-1) unstable; urgency=low
     - Copyright (C) 2002-2005 (was 2004).
 
  -- Anthony Fok <foka@debian.org>  Sun, 27 Jul 2008 12:09:37 +0800
-
-scim-pinyin (0.5.0-4.1) unstable; urgency=medium
-
-  * Non-maintainer upload.
-  * Add '20_gcc_4.3.dpatch' to fix FTBFS with GCC 4.3 (Closes: #441594)
-
- -- Chris Lamb <chris@chris-lamb.co.uk>  Sat, 12 Apr 2008 02:07:04 +0100
-
-scim-pinyin (0.5.0-4) unstable; urgency=low
-
-  * Rewrite debian/rules, using debian/rules from scim-tables as template.
-    - Use the platform detection code recommended by autotools-dev.
-    - Remove binary-common target and separate binary-arch and binary-indep
-      targets completely.
-    - Remove all the cruft introduced by dh_make.
-  * Introduce 10_missing-header dpatch, adding missing <cstring> header in a
-    few files and fixing FTBFS with GCC 4.3.  (Closes: #441594)
-  * Use "dpkg-query -W" in scim-chinese's preinst script to check conffiles
-    instead of parsing /var/lib/dpkg/status directly.
-  * Put upstream homepage into the Homepage field of the source package
-    instead of the Description field of the binary package.
-  * Rename XS-Vcs-* fields to Vcs-* as they are officially supported now.
-  * Add "dpkg-dev (>= 1.14.6)" in build dependency, due to the above usage of
-    Homepage and Vcs-* fields.
-  * Upgrade policy version to 3.7.3.
-  * Change maintainer's email address.
-
- -- Ming Hua <minghua-guest@users.alioth.debian.org>  Sat, 02 Feb 2008 12:05:33 -0600
 
 scim-pinyin (0.5.91-0ubuntu12) gutsy; urgency=low
 
@@ -82,21 +82,6 @@ scim-pinyin (0.5.91-0ubuntu9) gutsy; urgency=low
   * Run clean target, fixes build failure. LP: #128220.
 
  -- Matthias Klose <doko@ubuntu.com>  Thu, 30 Aug 2007 09:15:35 +0000
-
-scim-pinyin (0.5.0-3) unstable; urgency=low
-
-  * Adapt to scim's $(moduledir) change:  (Closes: #422739)
-    - Bump build dependency to libscim-dev (>= 1.4.6-1).
-    - Drop 10scim-plugin-module-install-dir dpatch, no longer needed.
-    - Use /usr/lib/scim-1.0/*/ instead of /usr/lib/scim-1.0/1.4.0/ in
-      debian/rules and debian/scim-pinyin.install, so that scim-pinyin can be
-      binNMUed for the next SCIM module ABI change.
-  * Update debian/watch file to use qa.debian.org redirect URL for
-    sourceforge.net.
-  * Add XS-Vcs-Svn and XS-Vcs-Browser fields in debian/control.
-  * Upgrade to policy version 3.7.2.2, no actual changes needed.
-
- -- Ming Hua <minghua@rice.edu>  Sun, 13 May 2007 17:54:00 -0500
 
 scim-pinyin (0.5.91-0ubuntu8) gutsy; urgency=low
 
@@ -161,6 +146,49 @@ scim-pinyin (0.5.91-0ubuntu1) dapper; urgency=low
   * Add postinst for register scim to im-switch 
 
  -- Hou ZhengPeng <zhengpeng.hou@gmail.com>  Thu,  2 Mar 2006 19:18:00 +0800
+
+scim-pinyin (0.5.0-4.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Add '20_gcc_4.3.dpatch' to fix FTBFS with GCC 4.3 (Closes: #441594)
+
+ -- Chris Lamb <chris@chris-lamb.co.uk>  Sat, 12 Apr 2008 02:07:04 +0100
+
+scim-pinyin (0.5.0-4) unstable; urgency=low
+
+  * Rewrite debian/rules, using debian/rules from scim-tables as template.
+    - Use the platform detection code recommended by autotools-dev.
+    - Remove binary-common target and separate binary-arch and binary-indep
+      targets completely.
+    - Remove all the cruft introduced by dh_make.
+  * Introduce 10_missing-header dpatch, adding missing <cstring> header in a
+    few files and fixing FTBFS with GCC 4.3.  (Closes: #441594)
+  * Use "dpkg-query -W" in scim-chinese's preinst script to check conffiles
+    instead of parsing /var/lib/dpkg/status directly.
+  * Put upstream homepage into the Homepage field of the source package
+    instead of the Description field of the binary package.
+  * Rename XS-Vcs-* fields to Vcs-* as they are officially supported now.
+  * Add "dpkg-dev (>= 1.14.6)" in build dependency, due to the above usage of
+    Homepage and Vcs-* fields.
+  * Upgrade policy version to 3.7.3.
+  * Change maintainer's email address.
+
+ -- Ming Hua <minghua-guest@users.alioth.debian.org>  Sat, 02 Feb 2008 12:05:33 -0600
+
+scim-pinyin (0.5.0-3) unstable; urgency=low
+
+  * Adapt to scim's $(moduledir) change:  (Closes: #422739)
+    - Bump build dependency to libscim-dev (>= 1.4.6-1).
+    - Drop 10scim-plugin-module-install-dir dpatch, no longer needed.
+    - Use /usr/lib/scim-1.0/*/ instead of /usr/lib/scim-1.0/1.4.0/ in
+      debian/rules and debian/scim-pinyin.install, so that scim-pinyin can be
+      binNMUed for the next SCIM module ABI change.
+  * Update debian/watch file to use qa.debian.org redirect URL for
+    sourceforge.net.
+  * Add XS-Vcs-Svn and XS-Vcs-Browser fields in debian/control.
+  * Upgrade to policy version 3.7.2.2, no actual changes needed.
+
+ -- Ming Hua <minghua@rice.edu>  Sun, 13 May 2007 17:54:00 -0500
 
 scim-pinyin (0.5.0-2) unstable; urgency=low
 

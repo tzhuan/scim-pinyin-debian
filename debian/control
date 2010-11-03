@@ -1,9 +1,10 @@
 Source: scim-pinyin
 Section: utils
 Priority: optional
-Maintainer: Ming Hua <minghua-guest@users.alioth.debian.org>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+XSBC-Original-Maintainer: Ming Hua <minghua-guest@users.alioth.debian.org>
 Uploaders: Osamu Aoki <osamu@debian.org>, Anthony Fok <foka@debian.org>
-Build-Depends: dpkg-dev (>= 1.14.6), debhelper (>= 5.0.0), dpatch, autotools-dev, libgtk2.0-dev, libscim-dev (>= 1.4.6), scim-gtk2-immodule, libltdl-dev
+Build-Depends: dpkg-dev (>= 1.14.6), debhelper (>= 5.0.0), dpatch, autotools-dev, libgtk2.0-dev, libscim-dev (>= 1.4.6), scim-gtk2-immodule, libltdl-dev, libskim-dev (>=1.4.4), kdelibs4-dev, skim
 Standards-Version: 3.8.0
 Vcs-Svn: svn://svn.debian.org/pkg-ime/scim-pinyin/trunk/
 Vcs-Browser: http://svn.debian.org/wsvn/pkg-ime/scim-pinyin/trunk/
@@ -20,6 +21,19 @@ Description: smart pinyin IM engine for SCIM platform
  This package provides smart pinyin IM engine for SCIM.  It includes the
  plugin modules and the data files.  With this module you can use the
  smart pinyin input method for Chinese.
+ .
+ For details about SCIM, please see the description of package scim.
+
+Package: skim-scim-pinyin
+Architecture: any
+Depends: ${shlibs:Depends}, skim, scim-pinyin
+Description: Skim support for Smart Pinyin IMEngine
+ SCIM (Smart Common Input Method) is an input method (IM) platform.
+ .
+ This package includes Skim support for Simplified Chinese
+ Smart Pinyin IMEngine.
+ .
+ Homepage: http://www.scim-im.org
  .
  For details about SCIM, please see the description of package scim.
 

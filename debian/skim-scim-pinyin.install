@@ -1,0 +1,7 @@
+usr/lib/kde3/kcm_skimplugin_scim_smartpinyin.so
+usr/lib/kde3/kcm_skimplugin_scim_smartpinyin.la
+
+usr/share/apps/skim/pics/smart-pinyin.png
+usr/share/config.kcfg/smartpinyin.kcfg
+usr/share/locale/*/LC_MESSAGES/skim-scim-pinyin.mo
+usr/share/services/skimconfiguredialog/skimplugin_scim_smartpinyin_config.desktop

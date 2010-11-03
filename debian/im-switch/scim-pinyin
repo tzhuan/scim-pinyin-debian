@@ -1,0 +1,19 @@
+XIM=SCIM
+if [ -e /usr/bin/skim ]; then
+    XIM_PROGRAM=/usr/bin/skim
+else
+    XIM_PROGRAM=/usr/bin/scim
+fi
+XIM_ARGS="-d"
+if [ -e /usr/lib/gtk-2.0/2.10.0/immodules/im-scim-bridge.so ]; then
+    GTK_IM_MODULE=scim-bridge
+else
+    GTK_IM_MODULE=xim
+fi
+if [ -e /usr/lib/qt3/plugins/inputmethods/libqscim.so ]; then
+    QT_IM_MODULE=scim
+else
+    QT_IM_MODULE=xim
+fi
+DEPENDS="scim | skim"
+

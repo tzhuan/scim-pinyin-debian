@@ -2,14 +2,14 @@
 set -e 
 
 # Clean up old conffile
-# (using the example from http://wiki.debian.org/DpkgConffileHandling)
+# using example from http://www.dpkg.org/ConffileHandling
 OLDCONFFILE="/etc/gconf/schemas/scim-chinese.schemas"
 case "$1" in
 "install" | "upgrade" )
-    if dpkg --compare-versions "$2" lt-nl "0.5.0"; then
+    if dpkg --compare-versions "$2" lt "0.5.0"; then
         if [ -e "$OLDCONFFILE" ]; then
             MD5SUM=`md5sum "$OLDCONFFILE" | sed -e "s/ .*//"`
-            OLDMD5SUM=`dpkg-query -W -f '${Conffiles}' scim-chinese | sed -n -e "\\' $OLDCONFFILE'{s/obsolete$//;s/.* //;p}"`
+            OLDMD5SUM=`sed -n -e "/^Conffiles:/,/^[^ ]/{\\' $OLDCONFFILE'{s/.* //;p}}" /var/lib/dpkg/status`
             if [ "$MD5SUM" = "$OLDMD5SUM" ]; then
                 echo -n "Removing obsolete conffile $OLDCONFFILE"
                 rm -f "$OLDCONFFILE"
