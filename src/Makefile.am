@@ -23,10 +23,11 @@ INCLUDES		= -I$(top_builddir) \
 			  -I$(top_srcdir)/intl \
 			  -DSCIM_ICONDIR=\"@SCIM_ICONDIR@\" \
 			  -DSCIM_PINYIN_LOCALEDIR=\"$(datadir)/locale\" \
-			  -DSCIM_PINYIN_DATADIR=\"@SCIM_PINYIN_DATADIR@\"
+			  -DSCIM_PINYIN_DATADIR=\"@SCIM_PINYIN_DATADIR@\" \
 			  -DSCIM_SMART_PINYIN_ICON_FILE=\"@SCIM_ICONDIR@/smart-pinyin.png\"
 
 noinst_HEADERS		= scim_pinyin_private.h \
+			  scim_stl_map.h \
 			  scim_phrase.h \
 			  scim_pinyin.h \
 		  	  scim_pinyin_global.h \

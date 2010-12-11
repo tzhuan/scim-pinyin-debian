@@ -7,7 +7,7 @@
  * 
  * Copyright (c) 2005 James Su <suzhe@tsinghua.org.cn>
  *
- * $Id: scim_pinyin_imengine.h,v 1.1.1.1 2005/01/06 13:31:02 suzhe Exp $
+ * $Id: scim_pinyin_imengine.h,v 1.3 2005/08/06 15:19:01 suzhe Exp $
  */
 
 #if !defined (__SCIM_PINYIN_SERVER_H)
@@ -24,6 +24,8 @@ class PinyinFactory : public IMEngineFactoryBase
     ConfigPointer  m_config;
 
     WideString     m_name;
+
+    PinyinParser  *m_pinyin_parser;
 
     String         m_user_data_directory;
     String         m_user_phrase_lib;
@@ -51,6 +53,10 @@ class PinyinFactory : public IMEngineFactoryBase
 
     time_t             m_last_time;
     time_t             m_save_period;
+
+    bool               m_shuang_pin;
+
+    PinyinShuangPinScheme m_shuang_pin_scheme;
 
     uint32             m_dynamic_sensitivity;
     uint32             m_smart_match_level;
@@ -82,6 +88,8 @@ public:
 private:
     bool init ();
 
+    void init_pinyin_parser ();
+
     void save_user_library ();
 
     void reload_config (const ConfigPointer &config);
@@ -89,7 +97,7 @@ private:
 
 class PinyinInstance : public IMEngineInstanceBase
 {
-    PinyinFactory *m_factory;
+    PinyinFactory       *m_factory;
 
     PinyinGlobal        *m_pinyin_global;
     PinyinTable         *m_pinyin_table;
@@ -106,6 +114,8 @@ class PinyinInstance : public IMEngineInstanceBase
     bool                 m_focused;
     bool                 m_simplified;
     bool                 m_traditional;
+
+    int                  m_lookup_table_def_page_size;
 
     int                  m_keys_caret;
     int                  m_lookup_caret;
@@ -157,8 +167,12 @@ public:
     virtual void trigger_property (const String &property);
 
 private:
+    void init_lookup_table_labels ();
+
     bool caret_left (bool home = false);
     bool caret_right (bool end = false);
+
+    bool validate_insert_key (char key);
 
     bool insert (char key);
     bool erase (bool backspace = true);
@@ -187,6 +201,7 @@ private:
     void refresh_status_property ();
     void refresh_letter_property ();
     void refresh_punct_property ();
+    void refresh_pinyin_scheme_property ();
 
     void calc_parsed_keys ();
     void calc_keys_preedit_index ();

@@ -1,172 +1,286 @@
-2004-08-22	06:4	James Su <suzhe@tsinghua.org.cn>
+2005-08-11	14:1	James Su <suzhe@tsinghua.org.cn>
 
-	Files:	scim-chinese.spec.in (1.3) (+6 -4)
+	Files:	configure.ac (1.9) (+2 -1)
+		skim/configure.in.in (1.7) (+2 -1)
+
+	Fixed a bug in configure script.
+
+2005-08-11	14:0	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	skim/configure.in.in (1.6) (+4 -1)
+
+	Fixed a bug in configure script.
+
+2005-08-11	13:4	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	configure.ac (1.8) (+1 -1)
+
+	Fixed a bug in configure script.
+
+2005-08-08	06:1	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	src/scim_pinyin.cpp (1.3) (+3 -3)
+
+	Use 'o' as placeholder of ZeroInitial.
+
+2005-08-07	14:5	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/configure.in.in (1.5) (+1 -1)
+
+	update the version number
+
+2005-08-06	17:0	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	Makefile.am (1.6) (+0 -16)
+		configure.ac (1.7) (+3 -2)
+		scim-pinyin.spec.in (1.3) (+34 -4)
+		po/de.po (1.2) (+37 -36)
+		po/fr.po (1.2) (+30 -30)
+		po/it.po (1.2) (+172 -156)
+		po/ja.po (1.3) (+32 -31)
+		po/ko.po (1.2) (+30 -30)
+		po/scim-pinyin.pot (1.2) (+30 -30)
+		po/zh_CN.po (1.2) (+30 -30)
+		po/zh_TW.po (1.2) (+30 -30)
+		skim/Makefile.am (1.4) (+2 -2)
+		skim/po/de.po (1.2) (+7 -350)
+
+	Fixed some make/install issues of skim support.
+	Update spec file to include skim support.
+	Bump to 0.5.90
+
+2005-08-06	15:1	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	src/scim_pinyin.h (1.3) (+7 -7)
+		src/scim_pinyin_imengine.cpp (1.6) (+242 -79)
+		src/scim_pinyin_imengine.h (1.3) (+16 -3)
+		src/scim_pinyin_imengine_config_keys.h (1.2) (+3 -1)
+
+	Support Shuang Pin.
+
+2005-08-06	12:0	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	src/Makefile.am (1.3) (+1 -1)
+		src/scim_pinyin.cpp (1.2) (+1596 -934)
+		src/scim_pinyin.h (1.2) (+869 -885)
+		src/scim_pinyin_global.cpp (1.2) (+7 -7)
+		src/scim_pinyin_imengine.cpp (1.5) (+18 -4)
+		src/scim_pinyin_imengine.h (1.2) (+3 -1)
+		src/scim_pinyin_phrase.cpp (1.2) (+9 -6)
+		src/scim_stl_map.h (1.1) ( )
+
+	Implemented new Pinyin Parser.
+
+2005-08-06	12:0	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	src/Makefile.am (1.4) (+1 -0)
 
 	*** empty log message ***
 
-2004-08-22	06:2	James Su <suzhe@tsinghua.org.cn>
+2005-05-10	23:0	LiuCougar <liuspider@users.sourceforge.net>
 
-	Files:	configure.ac (1.10) (+14 -4)
-		src/Makefile.am (1.4) (+2 -2)
+	Files:	skim/setupui/smartpinyin.kcfg (1.2) (+5 -5)
 
-	Fixed the install dir issue.
+	all bool value should be default to be false
 
-2004-08-22	01:3	LiuCougar <liuspider@users.sourceforge.net>
+2005-05-10	20:3	LiuCougar <liuspider@users.sourceforge.net>
 
-	Files:	configure.ac (1.9) (+8 -6)
+	Files:	configure.ac (1.6) (+12 -1)
+		skim/configure.in.in (1.4) (+5 -3)
 
-	fixed bug #1144
+	updated version to 0.5.1 and added option --disable-skim-support
 
-2004-08-21	14:4	James Su <suzhe@tsinghua.org.cn>
+2005-05-09	01:0	LiuCougar <liuspider@users.sourceforge.net>
 
-	Files:	configure.ac (1.8) (+2 -2)
-		src/Makefile.am (1.3) (+2 -2)
-		src/scim_pinyin_imengine.cpp (1.8) (+6 -2)
+	Files:	skim/admin/acinclude.m4.in (1.4) (+1 -1)
 
-	Fixed some dir issue.
+	qt 3.3 can be used with kde >= 3.2
 
-2004-08-16	05:4	James Su <suzhe@tsinghua.org.cn>
+2005-04-27	17:1	LiuCougar <liuspider@users.sourceforge.net>
 
-	Files:	configure.ac (1.7) (+1 -1)
-		po/ja.po (1.1) ( )
-		po/ko.po (1.2) (+24 -31)
-		po/zh_CN.po (1.6) (+27 -28)
-		po/zh_TW.po (1.6) (+27 -28)
-		src/scim_pinyin_imengine_setup.cpp (1.4) (+8 -8)
+	Files:	skim/Makefile.am (1.3) (+1 -1)
+		skim/icons/Makefile.am (1.1) ( )
+		skim/icons/smart-pinyin.png (1.1) ( )
+		skim/setupui/skimplugin_scim_smartpinyin_config.desktop (1.2) (+2 -2)
 
-	Added ja.po.
+	added icon
 
-2004-08-15	23:5	James Su <suzhe@tsinghua.org.cn>
+2005-04-18	23:5	LiuCougar <liuspider@users.sourceforge.net>
 
-	Files:	configure.ac (1.6) (+1 -1)
-		po/ko.po (1.1) ( )
-		po/zh_CN.po (1.5) (+68 -68)
-		po/zh_TW.po (1.5) (+68 -68)
+	Files:	src/scim_pinyin_imengine.cpp (1.4) (+9 -9)
 
-	Added ko.po, thanks Kitae <neeum@yahoo.com>
+	renamed SCIM_KEY_LockMask to SCIM_KEY_CapsLockMask according to libscim
 
-2004-08-13	02:3	James Su <suzhe@tsinghua.org.cn>
+2005-04-01	19:2	LiuCougar <liuspider@users.sourceforge.net>
 
-	Files:	ChangeLog (1.2) (+368 -5)
+	Files:	skim/admin/am_edit (1.7) (+12 -5)
+		skim/admin/cvs.sh (1.7) (+5 -1)
 
-	Update to 0.4.1
+	desktop po file support
 
-2004-08-10	04:0	James Su <suzhe@tsinghua.org.cn>
+2005-04-01	00:4	James Su <suzhe@tsinghua.org.cn>
 
-	Files:	configure.ac (1.5) (+2 -2)
-		src/scim_pinyin_imengine_setup.cpp (1.3) (+1 -2)
+	Files:	src/scim_pinyin_imengine.cpp (1.3) (+0 -6)
+
+	Revert the fix of hidding lookup table issue.
+
+2005-03-31	16:1	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	src/scim_pinyin_imengine.cpp (1.2) (+7 -1)
+
+	Fixed LookupTable not hiding issue with gtk based apps
+
+2005-03-29	00:4	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/Doxyfile.global (1.3) (+29 -8)
+		skim/admin/Makefile.common (1.3) (+1 -1)
+		skim/admin/acinclude.m4.in (1.3) (+472 -210)
+		skim/admin/am_edit (1.6) (+20 -14)
+		skim/admin/conf.change.pl (1.3) (+1 -1)
+		skim/admin/config.guess (1.2) (+211 -125)
+		skim/admin/config.sub (1.2) (+127 -45)
+		skim/admin/configure.in.bot.end (1.2) (+19 -1)
+		skim/admin/cvs.sh (1.6) (+77 -70)
+		skim/admin/detect-autoconf.sh (1.5) (+22 -22)
+		skim/admin/libtool.m4.in (1.6) (+128 -103)
+		skim/admin/ltmain.sh (1.3) (+65 -7)
+
+	updated admin to KDE 3.4.0
+
+2005-03-23	18:4	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/Makefile.am (1.2) (+1 -1)
+		skim/setupui/.cvsignore (1.1) ( )
+		skim/setupui/Makefile.am (1.1) ( )
+		skim/setupui/scimsmartpinyinsettingplugin.cpp (1.1) ( )
+		skim/setupui/scimsmartpinyinsettingplugin.h (1.1) ( )
+		skim/setupui/skimplugin_scim_smartpinyin_config.desktop (1.1) ( )
+		skim/setupui/smartpinyin.kcfg (1.1) ( )
+		skim/setupui/smartpinyin.kcfgc (1.1) ( )
+		skim/setupui/smartpinyinui.ui (1.1) ( )
+
+	renamed config dir to setupui
+
+2005-03-11	02:0	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/configure.in.in (1.3) (+2 -2)
+
+	require skim 1.2.1 now
+
+2005-03-11	01:5	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	configure.ac (1.5) (+1 -1)
+
+	require skim 1.2.1 now
+
+2005-03-06	14:0	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	Makefile.am (1.5) (+1 -1)
+		configure.ac (1.4) (+6 -10)
+		skim/configure.in.in (1.2) (+0 -9)
+
+	remove extra check macros
+
+2005-03-05	21:3	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/.cvsignore (1.1) ( )
+		skim/po/.cvsignore (1.1) ( )
 
 	*** empty log message ***
 
-2004-07-19	16:2	James Su <suzhe@tsinghua.org.cn>
+2005-03-05	21:2	LiuCougar <liuspider@users.sourceforge.net>
 
-	Files:	data/special_table (1.2) (+1 -1)
+	Files:	Makefile.am (1.4) (+7 -1)
+		bootstrap (1.2) (+3 -0)
+		configure.ac (1.3) (+34 -5)
+		skim/AUTHORS (1.1) ( )
+		skim/Makefile.am (1.1) ( )
+		skim/Makefile.cvs (1.1) ( )
+		skim/README (1.1) ( )
+		skim/bootstrap (1.1) ( )
+		skim/configure.in.in (1.1) ( )
+		skim/po/Makefile.am (1.1) ( )
+		skim/po/de.po (1.1) ( )
+		skim/po/fr.po (1.1) ( )
+		skim/po/it.po (1.1) ( )
+		skim/po/ja.po (1.1) ( )
+		skim/po/ko.po (1.1) ( )
+		skim/po/skim-scim-pinyin.pot (1.1) ( )
+		skim/po/zh_CN.po (1.1) ( )
+		skim/po/zh_TW.po (1.1) ( )
 
-	Updated the mail address.
+	added skim configure dialog (splitted from skim)
 
-2004-07-18	14:3	James Su <suzhe@tsinghua.org.cn>
+2005-03-03	23:5	James Su <suzhe@tsinghua.org.cn>
 
-	Files:	po/zh_CN.po (1.4) (+104 -105)
-		po/zh_TW.po (1.4) (+104 -105)
-		src/scim_pinyin_imengine.cpp (1.7) (+2 -2)
+	Files:	src/scim_pinyin_imengine_setup.cpp (1.2) (+2 -2)
 
-	Fixed the mode trigger issue.
+	Fixed a compilation issue on x86_64 with gcc 4.0.
 
-2004-07-02	14:5	James Su <suzhe@tsinghua.org.cn>
+2005-01-30	14:5	James Su <suzhe@tsinghua.org.cn>
 
-	Files:	src/scim_native_lookup_table.cpp (1.3) (+3 -1)
+	Files:	skim/admin/cvs.sh (1.5) (+1 -1)
 
-	Do not use different attrs for user defined phrases.
+	Added it.po
 
-2004-07-01	07:2	James Su <suzhe@tsinghua.org.cn>
-
-	Files:	src/scim_pinyin_imengine.cpp (1.6) (+3 -1)
-
-	Refresh all properties when reset.
-
-2004-06-20	23:1	LiuCougar <liuspider@users.sourceforge.net>
-
-	Files:	mkchlog (1.2) (+1 -1)
-
-	change liuspider's email
-
-2004-06-20	07:5	James Su <suzhe@tsinghua.org.cn>
-
-	Files:	src/scim_pinyin_imengine.cpp (1.5) (+1 -23)
-
-	Don't save config.
-
-2004-06-20	07:5	James Su <suzhe@tsinghua.org.cn>
-
-	Files:	configure.ac (1.4) (+3 -3)
-		mkchlog (1.1) ( )
-
-	Bump version to 0.4.0. Added mkchlog script.
-
-2004-06-19	10:3	James Su <suzhe@tsinghua.org.cn>
-
-	Files:	configure.ac (1.3) (+0 -14)
-		src/scim_pinyin_imengine.cpp (1.4) (+1 -2)
-
-	Cleanup configure.ac
-
-2004-06-12	11:1	James Su <suzhe@tsinghua.org.cn>
-
-	Files:	src/scim_pinyin_imengine.cpp (1.3) (+3 -17)
-		src/scim_pinyin_imengine_setup.cpp (1.2) (+1 -41)
-
-	Uses set_languages instead of set_locales.
-
-2004-06-11	23:5	James Su <suzhe@tsinghua.org.cn>
-
-	Files:	po/POTFILES.in (1.2) (+2 -2)
-		po/zh_CN.po (1.3) (+113 -91)
-		po/zh_TW.po (1.3) (+113 -91)
-
-	Fixed po compilation.
-
-2004-06-11	15:2	James Su <suzhe@tsinghua.org.cn>
-
-	Files:	src/scim_pinyin_imengine.cpp (1.2) (+36 -10)
-		src/scim_pinyin_imengine.h (1.2) (+7 -1)
-
-	Implemented config reload code.
-
-2004-06-11	07:2	James Su <suzhe@tsinghua.org.cn>
+2005-01-30	13:3	James Su <suzhe@tsinghua.org.cn>
 
 	Files:	configure.ac (1.2) (+1 -1)
-		scim-chinese.spec.in (1.2) (+2 -2)
-		po/zh_CN.po (1.2) (+1 -1)
-		po/zh_TW.po (1.2) (+1 -1)
-		schemas/scim-chinese.schemas.in (1.2) (+80 -80)
-		src/Makefile.am (1.2) (+8 -8)
-		src/scim_native_lookup_table.cpp (1.2) (+51 -44)
-		src/scim_native_lookup_table.h (1.2) (+137 -141)
-		src/scim_pinyin_imengine.cpp (1.1) ( )
-		src/scim_pinyin_imengine.h (1.1) ( )
-		src/scim_pinyin_imengine_setup.cpp (1.1) ( )
+		po/it.po (1.1) ( )
 
-	Updated to support newest SCIM code.
+	Added it.po
 
-2004-04-29	05:2	James Su <suzhe@tsinghua.org.cn>
+2005-01-29	02:2	James Su <suzhe@tsinghua.org.cn>
 
-	Files:	data/Makefile.am (1.1) ( )
-		data/phrase_lib (1.1) ( )
-		data/phrase_lib.txt (1.1) ( )
-		data/pinyin_phrase_index (1.1) ( )
-		data/pinyin_phrase_index.txt (1.1) ( )
-		data/pinyin_phrase_lib (1.1) ( )
-		data/pinyin_phrase_lib.txt (1.1) ( )
+	Files:	Makefile.am (1.3) (+0 -3)
+
+	Fixed aclocal option.
+
+2005-01-09	14:2	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	po/ja.po (1.2) (+5 -13)
+
+	Update ja.po
+
+2005-01-07	05:4	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	scim-pinyin.spec.in (1.2) (+2 -1)
+		data/Makefile.am (1.2) (+1 -1)
+		src/Makefile.am (1.2) (+3 -1)
+
+	Ready for 0.5.0.
+
+2005-01-06	15:0	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	Makefile.am (1.2) (+1 -1)
+
+	*** empty log message ***
+
+2005-01-06	13:4	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	data/.cvsignore (1.1) ( )
 		data/pinyin_table (1.1) ( )
 		data/pinyin_table.txt (1.1) ( )
 		data/smart-pinyin.png (1.1) ( )
 		data/special_table (1.1) ( )
 
-	Import data.
+	Initial revision
 
-2004-04-29	05:1	James Su <suzhe@tsinghua.org.cn>
+2005-01-06	13:4	James Su <suzhe@tsinghua.org.cn>
 
-	Files:	ABOUT-NLS (1.1) ( )
+	Files:	data/.cvsignore (1.1.1.1) (+0 -0)
+		data/pinyin_table (1.1.1.1) (+0 -0)
+		data/pinyin_table.txt (1.1.1.1) (+0 -0)
+		data/smart-pinyin.png (1.1.1.1) (+0 -0)
+		data/special_table (1.1.1.1) (+0 -0)
+
+	Initial import to sourceforge.net
+	Rename from scim-chinese to scim-pinyin.
+
+2005-01-06	13:3	James Su <suzhe@tsinghua.org.cn>
+
+	Files:	.cvsignore (1.1) ( )
+		ABOUT-NLS (1.1) ( )
 		AUTHORS (1.1) ( )
 		COPYING (1.1) ( )
 		ChangeLog (1.1) ( )
@@ -178,8 +292,17 @@
 		bootstrap (1.1) ( )
 		config.rpath (1.1) ( )
 		configure.ac (1.1) ( )
+		mkchlog (1.1) ( )
 		mkinstalldirs (1.1) ( )
-		scim-chinese.spec.in (1.1) ( )
+		scim-pinyin.spec.in (1.1) ( )
+		data/Makefile.am (1.1) ( )
+		data/phrase_lib (1.1) ( )
+		data/phrase_lib.txt (1.1) ( )
+		data/pinyin_phrase_index (1.1) ( )
+		data/pinyin_phrase_index.txt (1.1) ( )
+		data/pinyin_phrase_lib (1.1) ( )
+		data/pinyin_phrase_lib.txt (1.1) ( )
+		intl/.cvsignore (1.1) ( )
 		intl/ChangeLog (1.1) ( )
 		intl/Makefile.in (1.1) ( )
 		intl/VERSION (1.1) ( )
@@ -231,6 +354,7 @@
 		intl/vasnwprintf.h (1.1) ( )
 		intl/wprintf-parse.h (1.1) ( )
 		intl/xsize.h (1.1) ( )
+		m4/.cvsignore (1.1) ( )
 		m4/ChangeLog (1.1) ( )
 		m4/Makefile.am (1.1) ( )
 		m4/codeset.m4 (1.1) ( )
@@ -261,21 +385,26 @@
 		m4/wchar_t.m4 (1.1) ( )
 		m4/wint_t.m4 (1.1) ( )
 		m4/xsize.m4 (1.1) ( )
+		po/.cvsignore (1.1) ( )
 		po/ChangeLog (1.1) ( )
 		po/Makefile.in.in (1.1) ( )
 		po/Makevars (1.1) ( )
 		po/POTFILES.in (1.1) ( )
 		po/Rules-quot (1.1) ( )
 		po/boldquot.sed (1.1) ( )
+		po/de.po (1.1) ( )
 		po/en@boldquot.header (1.1) ( )
 		po/en@quot.header (1.1) ( )
+		po/fr.po (1.1) ( )
 		po/insert-header.sin (1.1) ( )
+		po/ja.po (1.1) ( )
+		po/ko.po (1.1) ( )
 		po/quot.sed (1.1) ( )
 		po/remove-potcdate.sin (1.1) ( )
+		po/scim-pinyin.pot (1.1) ( )
 		po/zh_CN.po (1.1) ( )
 		po/zh_TW.po (1.1) ( )
-		schemas/Makefile.am (1.1) ( )
-		schemas/scim-chinese.schemas.in (1.1) ( )
+		src/.cvsignore (1.1) ( )
 		src/Makefile.am (1.1) ( )
 		src/make_phrase.cpp (1.1) ( )
 		src/make_pinyin.cpp (1.1) ( )
@@ -288,8 +417,13 @@
 		src/scim_pinyin.h (1.1) ( )
 		src/scim_pinyin_global.cpp (1.1) ( )
 		src/scim_pinyin_global.h (1.1) ( )
+		src/scim_pinyin_imengine.cpp (1.1) ( )
+		src/scim_pinyin_imengine.h (1.1) ( )
+		src/scim_pinyin_imengine_config_keys.h (1.1) ( )
+		src/scim_pinyin_imengine_setup.cpp (1.1) ( )
 		src/scim_pinyin_phrase.cpp (1.1) ( )
 		src/scim_pinyin_phrase.h (1.1) ( )
+		src/scim_pinyin_private.h (1.1) ( )
 		src/scim_pinyin_smart_match.cpp (1.1) ( )
 		src/scim_pinyin_smart_match.h (1.1) ( )
 		src/scim_special_table.cpp (1.1) ( )
@@ -297,19 +431,27 @@
 
 	Initial revision
 
-2004-04-29	05:1	James Su <suzhe@tsinghua.org.cn>
+2005-01-06	13:3	James Su <suzhe@tsinghua.org.cn>
 
-	Files:	ABOUT-NLS (1.1.1.1) (+0 -0)
+	Files:	.cvsignore (1.1.1.1) (+0 -0)
+		ABOUT-NLS (1.1.1.1) (+0 -0)
 		AUTHORS (1.1.1.1) (+0 -0)
 		COPYING (1.1.1.1) (+0 -0)
+		ChangeLog (1.1.1.1) (+0 -0)
 		INSTALL (1.1.1.1) (+0 -0)
-		Makefile.am (1.1.1.1) (+0 -0)
 		NEWS (1.1.1.1) (+0 -0)
 		README (1.1.1.1) (+0 -0)
 		TODO (1.1.1.1) (+0 -0)
-		bootstrap (1.1.1.1) (+0 -0)
 		config.rpath (1.1.1.1) (+0 -0)
+		mkchlog (1.1.1.1) (+0 -0)
 		mkinstalldirs (1.1.1.1) (+0 -0)
+		data/phrase_lib (1.1.1.1) (+0 -0)
+		data/phrase_lib.txt (1.1.1.1) (+0 -0)
+		data/pinyin_phrase_index (1.1.1.1) (+0 -0)
+		data/pinyin_phrase_index.txt (1.1.1.1) (+0 -0)
+		data/pinyin_phrase_lib (1.1.1.1) (+0 -0)
+		data/pinyin_phrase_lib.txt (1.1.1.1) (+0 -0)
+		intl/.cvsignore (1.1.1.1) (+0 -0)
 		intl/ChangeLog (1.1.1.1) (+0 -0)
 		intl/Makefile.in (1.1.1.1) (+0 -0)
 		intl/VERSION (1.1.1.1) (+0 -0)
@@ -361,6 +503,7 @@
 		intl/vasnwprintf.h (1.1.1.1) (+0 -0)
 		intl/wprintf-parse.h (1.1.1.1) (+0 -0)
 		intl/xsize.h (1.1.1.1) (+0 -0)
+		m4/.cvsignore (1.1.1.1) (+0 -0)
 		m4/ChangeLog (1.1.1.1) (+0 -0)
 		m4/Makefile.am (1.1.1.1) (+0 -0)
 		m4/codeset.m4 (1.1.1.1) (+0 -0)
@@ -391,9 +534,11 @@
 		m4/wchar_t.m4 (1.1.1.1) (+0 -0)
 		m4/wint_t.m4 (1.1.1.1) (+0 -0)
 		m4/xsize.m4 (1.1.1.1) (+0 -0)
+		po/.cvsignore (1.1.1.1) (+0 -0)
 		po/ChangeLog (1.1.1.1) (+0 -0)
 		po/Makefile.in.in (1.1.1.1) (+0 -0)
 		po/Makevars (1.1.1.1) (+0 -0)
+		po/POTFILES.in (1.1.1.1) (+0 -0)
 		po/Rules-quot (1.1.1.1) (+0 -0)
 		po/boldquot.sed (1.1.1.1) (+0 -0)
 		po/en@boldquot.header (1.1.1.1) (+0 -0)
@@ -401,22 +546,149 @@
 		po/insert-header.sin (1.1.1.1) (+0 -0)
 		po/quot.sed (1.1.1.1) (+0 -0)
 		po/remove-potcdate.sin (1.1.1.1) (+0 -0)
-		schemas/Makefile.am (1.1.1.1) (+0 -0)
+		src/.cvsignore (1.1.1.1) (+0 -0)
 		src/make_phrase.cpp (1.1.1.1) (+0 -0)
 		src/make_pinyin.cpp (1.1.1.1) (+0 -0)
 		src/make_pinyin_phrase.cpp (1.1.1.1) (+0 -0)
+		src/scim_native_lookup_table.cpp (1.1.1.1) (+0 -0)
+		src/scim_native_lookup_table.h (1.1.1.1) (+0 -0)
 		src/scim_phrase.cpp (1.1.1.1) (+0 -0)
 		src/scim_phrase.h (1.1.1.1) (+0 -0)
-		src/scim_pinyin.cpp (1.1.1.1) (+0 -0)
-		src/scim_pinyin.h (1.1.1.1) (+0 -0)
-		src/scim_pinyin_global.cpp (1.1.1.1) (+0 -0)
 		src/scim_pinyin_global.h (1.1.1.1) (+0 -0)
-		src/scim_pinyin_phrase.cpp (1.1.1.1) (+0 -0)
 		src/scim_pinyin_phrase.h (1.1.1.1) (+0 -0)
+		src/scim_pinyin_private.h (1.1.1.1) (+0 -0)
 		src/scim_pinyin_smart_match.cpp (1.1.1.1) (+0 -0)
 		src/scim_pinyin_smart_match.h (1.1.1.1) (+0 -0)
 		src/scim_special_table.cpp (1.1.1.1) (+0 -0)
 		src/scim_special_table.h (1.1.1.1) (+0 -0)
 
-	Initial import of GPL version.
+	Initial import to sourceforge.net
+	Rename from scim-chinese to scim-pinyin.
+
+2004-10-07	23:3	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/libtool.m4.in (1.5) (+240 -388)
+
+	this is the right file for the last commit
+
+2004-10-07	14:1	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/libtool.m4.in (1.4) (+14 -0)
+
+	reverted to the libtool.m4.in in the kde distribution, for the new one does not generate *.la files correctly. however, the reverted one is patched with the icc/icpc compiler support
+
+2004-10-05	18:2	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/libtool.m4.in (1.3) (+384 -238)
+
+	updated libtool to 1.5.8
+
+2004-08-26	02:4	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/am_edit (1.5) (+2 -2)
+
+	updated desktop file for ja and merge in latest string into po/pot files
+
+2004-08-24	18:3	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/am_edit (1.4) (+4 -3)
+		skim/admin/cvs.sh (1.4) (+2 -1)
+
+	verbos when updated translation
+
+2004-08-22	22:0	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/am_edit (1.3) (+4 -1)
+		skim/admin/cvs.sh (1.3) (+5 -1)
+
+	use po file to translate desktop files
+
+2004-08-19	18:0	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/detect-autoconf.sh (1.4) (+25 -63)
+
+	add the patch from "Dawit A." <adawit@kde.org>
+
+2004-06-11	00:1	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/detect-autoconf.sh (1.3) (+5 -0)
+
+	prefer autoconf 2.59 rather than 2.57
+
+2004-05-02	16:2	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/ChangeLog (1.3) (+1 -1)
+
+	email address changed
+
+2004-04-13	00:5	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/intltool-extract.in (1.1) ( )
+		skim/admin/intltool-merge.in (1.1) ( )
+		skim/admin/intltool-update.in (1.1) ( )
+
+	*** empty log message ***
+
+2004-04-06	04:3	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/ChangeLog (1.2) (+2 -761)
+		skim/admin/Doxyfile.am (1.2) (+23 -7)
+		skim/admin/Doxyfile.global (1.2) (+346 -188)
+		skim/admin/Makefile.common (1.2) (+4 -3)
+		skim/admin/acinclude.m4.in (1.2) (+609 -623)
+		skim/admin/am_edit (1.2) (+425 -125)
+		skim/admin/conf.change.pl (1.2) (+5 -4)
+		skim/admin/config.pl (1.2) (+19 -18)
+		skim/admin/config.rpath (1.1) ( )
+		skim/admin/cvs-clean.pl (1.2) (+1 -1)
+		skim/admin/cvs.sh (1.2) (+237 -92)
+		skim/admin/debianrules (1.2) (+21 -97)
+		skim/admin/depcomp (1.2) (+30 -0)
+		skim/admin/detect-autoconf.sh (1.2) (+32 -21)
+		skim/admin/install-sh (1.2) (+66 -41)
+		skim/admin/libtool.m4.in (1.2) (+1202 -748)
+		skim/admin/ltmain.sh (1.2) (+1187 -416)
+
+	upgrade to automake-1.7 with up-to-date KDE support built-in
+
+2003-09-15	12:0	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/compile (1.1.1.1) (+0 -0)
+		skim/admin/configure.in.min (1.1.1.1) (+0 -0)
+		skim/admin/missing (1.1.1.1) (+0 -0)
+		skim/admin/mkinstalldirs (1.1.1.1) (+0 -0)
+		skim/admin/nmcheck (1.1.1.1) (+0 -0)
+		skim/admin/ylwrap (1.1.1.1) (+0 -0)
+
+	init import of scim-panel-kde
+
+2003-09-15	12:0	LiuCougar <liuspider@users.sourceforge.net>
+
+	Files:	skim/admin/ChangeLog (1.1) ( )
+		skim/admin/Doxyfile.am (1.1) ( )
+		skim/admin/Doxyfile.global (1.1) ( )
+		skim/admin/Makefile.common (1.1) ( )
+		skim/admin/acinclude.m4.in (1.1) ( )
+		skim/admin/am_edit (1.1) ( )
+		skim/admin/compile (1.1) ( )
+		skim/admin/conf.change.pl (1.1) ( )
+		skim/admin/config.guess (1.1) ( )
+		skim/admin/config.pl (1.1) ( )
+		skim/admin/config.sub (1.1) ( )
+		skim/admin/configure.in.bot.end (1.1) ( )
+		skim/admin/configure.in.min (1.1) ( )
+		skim/admin/cvs-clean.pl (1.1) ( )
+		skim/admin/cvs.sh (1.1) ( )
+		skim/admin/debianrules (1.1) ( )
+		skim/admin/depcomp (1.1) ( )
+		skim/admin/detect-autoconf.sh (1.1) ( )
+		skim/admin/install-sh (1.1) ( )
+		skim/admin/libtool.m4.in (1.1) ( )
+		skim/admin/ltmain.sh (1.1) ( )
+		skim/admin/missing (1.1) ( )
+		skim/admin/mkinstalldirs (1.1) ( )
+		skim/admin/nmcheck (1.1) ( )
+		skim/admin/ylwrap (1.1) ( )
+
+	Initial revision
 

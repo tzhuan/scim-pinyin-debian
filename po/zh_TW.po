@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: scim-chinese 0.2.1\n"
 "Report-Msgid-Bugs-To: James Su <suzhe@tsinghua.org.cn>\n"
-"POT-Creation-Date: 2005-01-06 14:45+0800\n"
+"POT-Creation-Date: 2005-08-07 00:00+0800\n"
 "PO-Revision-Date: 2003-05-26 17:16+0800\n"
 "Last-Translator: James Su<suzhe@tsinghua.org.cn>\n"
 "Language-Team: James Su<suzhe@tsinghua.org.cn>\n"
@@ -14,85 +14,81 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/scim_pinyin_imengine.cpp:102
+#: src/scim_pinyin_imengine.cpp:120
 msgid "The status of the current input method. Click to change it."
 msgstr "當前輸入法的狀態. 點擊可以改變."
 
-#: src/scim_pinyin_imengine.cpp:103
+#: src/scim_pinyin_imengine.cpp:121
 msgid "The input mode of the letters. Click to toggle between half and full."
 msgstr "字符輸入模式. 點擊可以在全/半角之間切換."
 
-#: src/scim_pinyin_imengine.cpp:104
+#: src/scim_pinyin_imengine.cpp:122
 msgid "Full/Half Letter"
 msgstr "全/半角字符"
 
-#: src/scim_pinyin_imengine.cpp:105
+#: src/scim_pinyin_imengine.cpp:123
 msgid ""
 "The input mode of the puncutations. Click to toggle between half and full."
 msgstr "標點符號輸入模式. 點擊可以在全/半角之間切換."
 
-#: src/scim_pinyin_imengine.cpp:106
+#: src/scim_pinyin_imengine.cpp:124
 msgid "Full/Half Punct"
 msgstr "全/半角標點"
 
-#: src/scim_pinyin_imengine.cpp:400 src/scim_pinyin_imengine_setup.cpp:67
-msgid "Smart Pinyin"
-msgstr "智能拼音"
-
-#: src/scim_pinyin_imengine.cpp:501
+#: src/scim_pinyin_imengine.cpp:550
 msgid "Copyright (C) 2002, 2003 James Su <suzhe@tsinghua.org.cn>"
 msgstr "版權所有 (C) 2002, 2003 James Su <suzhe@tsinghua.org.cn>"
 
-#: src/scim_pinyin_imengine.cpp:530
+#: src/scim_pinyin_imengine.cpp:579
 msgid "Hot Keys:"
 msgstr "熱鍵: "
 
-#: src/scim_pinyin_imengine.cpp:531 src/scim_pinyin_imengine.cpp:533
-#: src/scim_pinyin_imengine.cpp:535 src/scim_pinyin_imengine.cpp:537
-#: src/scim_pinyin_imengine.cpp:539 src/scim_pinyin_imengine.cpp:541
-#: src/scim_pinyin_imengine.cpp:543
+#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
+#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
+#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
+#: src/scim_pinyin_imengine.cpp:592
 msgid ""
 "\n"
 "\n"
 "  "
 msgstr ""
 
-#: src/scim_pinyin_imengine.cpp:531 src/scim_pinyin_imengine.cpp:533
-#: src/scim_pinyin_imengine.cpp:535 src/scim_pinyin_imengine.cpp:537
-#: src/scim_pinyin_imengine.cpp:539 src/scim_pinyin_imengine.cpp:541
-#: src/scim_pinyin_imengine.cpp:543
+#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
+#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
+#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
+#: src/scim_pinyin_imengine.cpp:592
 msgid ":\n"
 msgstr ""
 
-#: src/scim_pinyin_imengine.cpp:532
+#: src/scim_pinyin_imengine.cpp:581
 msgid "    Switch between full/half width letter mode."
 msgstr "    切換 全角/半角 字符模式."
 
-#: src/scim_pinyin_imengine.cpp:534
+#: src/scim_pinyin_imengine.cpp:583
 msgid "    Switch between full/half width punctuation mode."
 msgstr "    切換 全角/半角 標點模式."
 
-#: src/scim_pinyin_imengine.cpp:536
+#: src/scim_pinyin_imengine.cpp:585
 msgid "    Switch between Simplified/Traditional Chinese mode."
 msgstr "    切換 簡/繁 中文模式."
 
-#: src/scim_pinyin_imengine.cpp:538
+#: src/scim_pinyin_imengine.cpp:587
 msgid "    Switch between English/Chinese mode."
 msgstr "    切換 英文/中文 模式."
 
-#: src/scim_pinyin_imengine.cpp:540
+#: src/scim_pinyin_imengine.cpp:589
 msgid "    Page up in lookup table."
 msgstr "    向上翻頁."
 
-#: src/scim_pinyin_imengine.cpp:542
+#: src/scim_pinyin_imengine.cpp:591
 msgid "    Page down in lookup table."
 msgstr "    向下翻頁."
 
-#: src/scim_pinyin_imengine.cpp:544
+#: src/scim_pinyin_imengine.cpp:593
 msgid "    Disable the selected user created phrase."
 msgstr "    禁止選中的用戶詞組."
 
-#: src/scim_pinyin_imengine.cpp:545
+#: src/scim_pinyin_imengine.cpp:594
 msgid ""
 "\n"
 "\n"
@@ -104,7 +100,7 @@ msgstr ""
 "  Esc:\n"
 "    復位輸入法.\n"
 
-#: src/scim_pinyin_imengine.cpp:547
+#: src/scim_pinyin_imengine.cpp:596
 msgid ""
 "\n"
 "\n"
@@ -120,7 +116,7 @@ msgstr ""
 "    按空格或者回車鍵提交輸入的字符串\n"
 "    並退出該模式."
 
-#: src/scim_pinyin_imengine.cpp:551
+#: src/scim_pinyin_imengine.cpp:600
 #, fuzzy
 msgid ""
 "\n"
@@ -143,6 +139,10 @@ msgstr ""
 "      輸入 \"imath\" 將得到常用的數學符號.\n"
 "    要了解該模式的詳細信息，請參閱:\n"
 "    /usr/share/scim/chinese/special_table"
+
+#: src/scim_pinyin_imengine_setup.cpp:67
+msgid "Smart Pinyin"
+msgstr "智能拼音"
 
 #: src/scim_pinyin_imengine_setup.cpp:72
 msgid "An IMEngine Module for Chinese which utilizes pinyin input method."

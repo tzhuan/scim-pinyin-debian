@@ -1,8 +1,8 @@
 # Process this file with autoconf to produce a configure script.
-AC_INIT(scim-pinyin, 0.5.0, suzhe@tsinghua.org.cn)
+AC_INIT(scim-pinyin, 0.5.91, suzhe@tsinghua.org.cn) #do not forget to edit skim/configure.in.in to change the version
 AC_CONFIG_SRCDIR([src/scim_pinyin_imengine.h])
 
-SCIM_VERSION=1.1.0
+SCIM_VERSION=1.2.0
 AC_SUBST(SCIM_VERSION)
 
 GETTEXT_PACKAGE=scim-pinyin
@@ -14,7 +14,7 @@ AM_INIT_AUTOMAKE
 AM_CONFIG_HEADER([config.h])
 
 # Init gettext
-ALL_LINGUAS="zh_CN zh_TW ko ja de fr"
+ALL_LINGUAS="zh_CN zh_TW ko ja de fr it"
 AM_GNU_GETTEXT
 
 # Init libtool
@@ -72,6 +72,13 @@ AC_ARG_ENABLE(debug,
        	      enable_debug=yes,
 	      enable_debug=no)
 
+AC_ARG_ENABLE(skim-support,
+              [  --disable-skim-support  Enable skim Setup UI],
+              skim_support=no,
+              skim_support=yes)
+
+AM_CONDITIONAL(SCIM_BUILD_SKIM_SETUP, [test "$skim_support" = "yes"])
+
 if test "$enable_debug" = "yes"; then
   AC_DEFINE(ENABLE_DEBUG,1,[Define this to enable the debug facility in libscim])
   CFLAGS="$CFLAGS -g"
@@ -112,10 +119,41 @@ SCIM_PINYIN_DATADIR=$SCIM_DATADIR/pinyin
 AC_SUBST(SCIM_PINYIN_DATADIR)
 
 AC_CONFIG_FILES([Makefile
-		 m4/Makefile 
-		 src/Makefile
+                 m4/Makefile
+                 src/Makefile
 		 data/Makefile
-		 intl/Makefile
-		 po/Makefile.in
-		 scim-pinyin.spec])
+                 intl/Makefile
+                 po/Makefile.in
+                 scim-pinyin.spec])
+
+if test "$skim_support" = "yes"; then
+REQUIRED_SKIM_VERSION=1.2.1
+dnl skim probably has been installed under prefix=$KDEDIR, so add it to search path of pkgconfig
+kde_libsuffix=`kde-config --libsuffix`
+test -z "$KDEDIR" && KDEDIR=`kde-config --prefix`
+AC_SUBST(KDEDIR)
+export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:$KDEDIR/lib${kde_libsuffix}/pkgconfig
+PKG_CHECK_MODULES(SKIM, [skim >= $REQUIRED_SKIM_VERSION],
+                        [HAS_SKIM=yes],
+                        [HAS_SKIM=no])
+else
+HAS_SKIM=no
+fi
+
+if test "x$HAS_SKIM" = "xyes"; then
+
+PKG_CHECK_MODULES(SCIM_KDEUTILS,[scim_kdeutils >= $REQUIRED_SKIM_VERSION],
+                                [HAS_KDEUTILS=yes],
+                                [HAS_KDEUTILS=no])
+
+  if test "x$HAS_KDEUTILS" = "xyes"; then
+      SCIM_PINYIN_ENABLE_SKIM_SUPPORT=1
+      AC_CONFIG_SUBDIRS(skim)
+  else
+      SCIM_PINYIN_ENABLE_SKIM_SUPPORT=0
+  fi
+fi
+
+AM_CONDITIONAL(SCIM_PINYIN_ENABLE_SKIM_SUPPORT, [test "$HAS_KDEUTILS" = "yes"])
+AC_SUBST(SCIM_PINYIN_ENABLE_SKIM_SUPPORT)
 AC_OUTPUT

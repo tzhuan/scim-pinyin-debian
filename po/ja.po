@@ -5,51 +5,48 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ja\n"
 "Report-Msgid-Bugs-To: James Su <suzhe@tsinghua.org.cn>\n"
-"POT-Creation-Date: 2005-01-06 14:45+0800\n"
-"PO-Revision-Date: 2004-08-15 21:50+0900\n"
+"POT-Creation-Date: 2005-08-07 00:00+0800\n"
+"PO-Revision-Date: 2005-01-09 14:00+0900\n"
 "Last-Translator: Yukiko Bando <ybando@k6.dion.ne.jp>\n"
 "Language-Team: Japanese <ja@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+":Report-Msgid-Bugs-To: James Su <suzhe@tsinghua.org.cn>\n"
 
-#: src/scim_pinyin_imengine.cpp:102
+#: src/scim_pinyin_imengine.cpp:120
 msgid "The status of the current input method. Click to change it."
 msgstr "現在の入力モード。変更するにはここをクリックして下さい。"
 
-#: src/scim_pinyin_imengine.cpp:103
+#: src/scim_pinyin_imengine.cpp:121
 msgid "The input mode of the letters. Click to toggle between half and full."
 msgstr "文字入力モード。全角/半角文字に切替えるにはここをクリックして下さい。"
 
-#: src/scim_pinyin_imengine.cpp:104
+#: src/scim_pinyin_imengine.cpp:122
 msgid "Full/Half Letter"
 msgstr "全角/半角文字"
 
-#: src/scim_pinyin_imengine.cpp:105
+#: src/scim_pinyin_imengine.cpp:123
 msgid ""
 "The input mode of the puncutations. Click to toggle between half and full."
 msgstr "句読点入力モード。全角/半角に切替えるにはここをクリックして下さい。"
 
-#: src/scim_pinyin_imengine.cpp:106
+#: src/scim_pinyin_imengine.cpp:124
 msgid "Full/Half Punct"
 msgstr "全角/半角句読点"
 
-#: src/scim_pinyin_imengine.cpp:400 src/scim_pinyin_imengine_setup.cpp:67
-msgid "Smart Pinyin"
-msgstr "智能ピンイン"
-
-#: src/scim_pinyin_imengine.cpp:501
+#: src/scim_pinyin_imengine.cpp:550
 msgid "Copyright (C) 2002, 2003 James Su <suzhe@tsinghua.org.cn>"
 msgstr "Copyright (C) 2002, 2003 James Su <suzhe@tsinghua.org.cn>"
 
-#: src/scim_pinyin_imengine.cpp:530
+#: src/scim_pinyin_imengine.cpp:579
 msgid "Hot Keys:"
 msgstr "ショートカットキー"
 
-#: src/scim_pinyin_imengine.cpp:531 src/scim_pinyin_imengine.cpp:533
-#: src/scim_pinyin_imengine.cpp:535 src/scim_pinyin_imengine.cpp:537
-#: src/scim_pinyin_imengine.cpp:539 src/scim_pinyin_imengine.cpp:541
-#: src/scim_pinyin_imengine.cpp:543
+#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
+#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
+#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
+#: src/scim_pinyin_imengine.cpp:592
 msgid ""
 "\n"
 "\n"
@@ -59,42 +56,42 @@ msgstr ""
 "\n"
 "  "
 
-#: src/scim_pinyin_imengine.cpp:531 src/scim_pinyin_imengine.cpp:533
-#: src/scim_pinyin_imengine.cpp:535 src/scim_pinyin_imengine.cpp:537
-#: src/scim_pinyin_imengine.cpp:539 src/scim_pinyin_imengine.cpp:541
-#: src/scim_pinyin_imengine.cpp:543
+#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
+#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
+#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
+#: src/scim_pinyin_imengine.cpp:592
 msgid ":\n"
 msgstr ":\n"
 
-#: src/scim_pinyin_imengine.cpp:532
+#: src/scim_pinyin_imengine.cpp:581
 msgid "    Switch between full/half width letter mode."
 msgstr "    全角/半角文字切替"
 
-#: src/scim_pinyin_imengine.cpp:534
+#: src/scim_pinyin_imengine.cpp:583
 msgid "    Switch between full/half width punctuation mode."
 msgstr "    全角/半角句読点切替"
 
-#: src/scim_pinyin_imengine.cpp:536
+#: src/scim_pinyin_imengine.cpp:585
 msgid "    Switch between Simplified/Traditional Chinese mode."
 msgstr "    簡体/繁体中国語切替"
 
-#: src/scim_pinyin_imengine.cpp:538
+#: src/scim_pinyin_imengine.cpp:587
 msgid "    Switch between English/Chinese mode."
 msgstr "    英語/中国語切替"
 
-#: src/scim_pinyin_imengine.cpp:540
+#: src/scim_pinyin_imengine.cpp:589
 msgid "    Page up in lookup table."
 msgstr "    候補ウィンドウで前のページに戻る"
 
-#: src/scim_pinyin_imengine.cpp:542
+#: src/scim_pinyin_imengine.cpp:591
 msgid "    Page down in lookup table."
 msgstr "    候補ウィンドウで次のページに進む"
 
-#: src/scim_pinyin_imengine.cpp:544
+#: src/scim_pinyin_imengine.cpp:593
 msgid "    Disable the selected user created phrase."
 msgstr "    選択したユーザー定義フレーズを無効にする"
 
-#: src/scim_pinyin_imengine.cpp:545
+#: src/scim_pinyin_imengine.cpp:594
 msgid ""
 "\n"
 "\n"
@@ -106,7 +103,7 @@ msgstr ""
 "  Esc:\n"
 "    入力方式をリセット\n"
 
-#: src/scim_pinyin_imengine.cpp:547
+#: src/scim_pinyin_imengine.cpp:596
 msgid ""
 "\n"
 "\n"
@@ -122,8 +119,7 @@ msgstr ""
 "    スペースもしくはリターンキーを押すと入力\n"
 "    した文字列を確定し元の入力モードに戻ります。"
 
-#: src/scim_pinyin_imengine.cpp:551
-#, fuzzy
+#: src/scim_pinyin_imengine.cpp:600
 msgid ""
 "\n"
 "\n"
@@ -147,7 +143,11 @@ msgstr ""
 "    候補ウィンドウに表示されます。\n"
 "    この入力モードの詳細については次のファイルを\n"
 "    参照して下さい。\n"
-"    /usr/share/scim/chinese/special_table"
+"    /usr/share/scim/pinyin/special_table"
+
+#: src/scim_pinyin_imengine_setup.cpp:67
+msgid "Smart Pinyin"
+msgstr "智能ピンイン"
 
 #: src/scim_pinyin_imengine_setup.cpp:72
 msgid "An IMEngine Module for Chinese which utilizes pinyin input method."
@@ -202,7 +202,6 @@ msgid "Select full width puncutation keys"
 msgstr "全角/半角句読点切替キーの設定"
 
 #: src/scim_pinyin_imengine_setup.cpp:171
-#, fuzzy
 msgid ""
 "The key events to switch full/half width punctuation input mode. Click on "
 "the button on the right to edit it."
@@ -219,7 +218,6 @@ msgid "Select full width letter keys"
 msgstr "全角/半角文字切替キーの設定"
 
 #: src/scim_pinyin_imengine_setup.cpp:188
-#, fuzzy
 msgid ""
 "The key events to switch full/half width letter input mode. Click on the "
 "button on the right to edit it."
@@ -236,7 +234,6 @@ msgid "Select mode switch keys"
 msgstr "入力モード切替キーの設定"
 
 #: src/scim_pinyin_imengine_setup.cpp:205
-#, fuzzy
 msgid ""
 "The key events to change current input mode. Click on the button on the "
 "right to edit it."
@@ -253,7 +250,6 @@ msgid "Select Chinese mode switch keys"
 msgstr "中国語モード切替キーの設定"
 
 #: src/scim_pinyin_imengine_setup.cpp:225
-#, fuzzy
 msgid ""
 "The key events to change current Chinese input mode. .Click on the button on "
 "the right to edit it"
@@ -270,7 +266,6 @@ msgid "Select page up keys"
 msgstr "前ページキーの設定"
 
 #: src/scim_pinyin_imengine_setup.cpp:242
-#, fuzzy
 msgid ""
 "The key events to page up the lookup table. Click on the button on the right "
 "to edit it."
@@ -287,7 +282,6 @@ msgid "Select page down keys"
 msgstr "次ページキーの設定"
 
 #: src/scim_pinyin_imengine_setup.cpp:259
-#, fuzzy
 msgid ""
 "The key events to page down the lookup table. Click on the button on the "
 "right to edit it."
@@ -304,13 +298,12 @@ msgid "Select disable phrase keys"
 msgstr "フレーズ取消キーの設定"
 
 #: src/scim_pinyin_imengine_setup.cpp:276
-#, fuzzy
 msgid ""
 "The key events to disable the currently selected user defined phrase. Click "
 "on the button on the right to edit it."
 msgstr ""
-"選択したフレーズを無効にするキー。変更する場合は\n"
-"右のボタンをクリックして下さい。"
+"選択したユーザ定義フレーズを無効にするキー。変更する\n"
+"場合は右のボタンをクリックして下さい。"
 
 #: src/scim_pinyin_imengine_setup.cpp:398
 msgid "Input"
