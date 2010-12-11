@@ -1,7 +1,20 @@
+scim-pinyin (0.5.91-2) unstable; urgency=low
+
+  * Removed old transitional package: scim-chinese (Closes: #477536)
+    and made related changes.
+  * Updated copyright file to use proper GPL-2 instead of GPL.
+  * Updated control file to update dependencies and VCS entries.
+  * Updated Standards-Version to 3.9.1.
+  * Fixed typo in 0.5.91-1.1 in changelog.
+  * Did not add the skim-scim-pinyin package like Ubuntu due to Debian 
+    freeze etc.  Updated README.Debian.
+
+ -- Osamu Aoki <osamu@debian.org>  Sat, 11 Dec 2010 15:11:54 +0900
+
 scim-pinyin (0.5.91-1.1) unstable; urgency=low
 
   * Non-maintainer upload.
-  * Explicitely depend on libltdl-dev (Closes: #590412).
+  * Explicitly depend on libltdl-dev (Closes: #590412).
 
  -- Nico Golde <nion@debian.org>  Wed, 04 Aug 2010 13:43:00 +0200
 
