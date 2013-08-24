@@ -1,32 +1,48 @@
-This package was debianized by Ming Hua <minghua@rice.edu> on
-Fri, 30 Apr 2004 14:58:29 -0500.
+Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: scim-pinyin
+Upstream-Contact: SCIM Development Team <scim-devel@lists.sourceforge.net>
+Source: http://sourceforge.net/projects/scim/files/scim-pinyin
+Comment: This package was debianized by Ming Hua <minghua@rice.edu> on
+	Fri, 30 Apr 2004 14:58:29 -0500.
 
-Upstream Author:  James Su <suzhe@tsinghua.org.cn>
-
-Home Page:  http://www.scim-im.org/
-
-The package was downloaded from http://prdownloads.sourceforge.net/scim/
-
-Copyright:
-
-   Smart Common Input Method -- Smart Pinyin Module
-
-   Copyright (C) 2002-2005, James Su <suzhe@tsinghua.org.cn>
-
+Files: *
+Copyright: 2002-2005, James Su <suzhe@tsinghua.org.cn>
+	   2006-2013, SCIM Development Team
+License: GPL-2+
    This package is free software; you can redistribute it and/or modify
    it under the terms of the GNU General Public License as published by
    the Free Software Foundation; version 2 dated June, 1991.
-
+   .
    This package is distributed in the hope that it will be useful,
    but WITHOUT ANY WARRANTY; without even the implied warranty of
    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
    GNU General Public License for more details.
-
+   .
    You should have received a copy of the GNU General Public License
    along with this package; if not, write to the Free Software
    Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301,
    USA.
+   .
+   On Debian systems, the complete text of the GNU General
+   Public License can be found in `/usr/share/common-licenses/GPL-2'.
 
-On Debian systems, the complete text of the GNU General
-Public License can be found in `/usr/share/common-licenses/GPL-2'.
-
+Files: debian/*
+Copyright: 2004-2012, Ming Hua
+           2013, Benda Xu
+License: GPL-2+
+   This package is free software; you can redistribute it and/or modify
+   it under the terms of the GNU General Public License as published by
+   the Free Software Foundation; version 2 dated June, 1991.
+   .
+   This package is distributed in the hope that it will be useful,
+   but WITHOUT ANY WARRANTY; without even the implied warranty of
+   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+   GNU General Public License for more details.
+   .
+   You should have received a copy of the GNU General Public License
+   along with this package; if not, write to the Free Software
+   Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301,
+   USA.
+   .
+   On Debian systems, the complete text of the GNU General
+   Public License can be found in `/usr/share/common-licenses/GPL-2'.

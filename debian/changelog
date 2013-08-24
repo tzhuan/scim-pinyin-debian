@@ -1,3 +1,15 @@
+scim-pinyin (0.5.92-1) unstable; urgency=low
+
+  * Switch to dpkg-source 3.0 (quilt) format.
+  * New upstream release. (Closes: #679806)
+  * Reintroducing after removal.
+  * Add IME Packaging Team as maintainer replacing Ming Hua(retired).
+  * Migrate to format 1.0 for debian/copyright.
+  * Migrate to debhelper 9.
+  * Remove AUTHORS file from doc.
+
+ -- Benda Xu <heroxbd@gentoo.org>  Thu, 18 Apr 2013 13:16:11 +0900
+
 scim-pinyin (0.5.91-2) unstable; urgency=low
 
   * Removed old transitional package: scim-chinese (Closes: #477536)
