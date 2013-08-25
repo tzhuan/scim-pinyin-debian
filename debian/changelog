@@ -1,3 +1,12 @@
+scim-pinyin (0.5.92-2) unstable; urgency=low
+
+  * Team upload.
+  * Add lintian overrides for spelling-error-in-binary "Ang".
+  * Update VCS-* URLs.
+  * Update debian/rules.
+
+ -- Osamu Aoki <osamu@debian.org>  Sun, 25 Aug 2013 15:09:37 +0900
+
 scim-pinyin (0.5.92-1) unstable; urgency=low
 
   * Switch to dpkg-source 3.0 (quilt) format.

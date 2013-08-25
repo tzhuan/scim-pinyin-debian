@@ -13,8 +13,8 @@ Build-Depends: autotools-dev,
                scim-gtk-immodule
 Standards-Version: 3.9.4
 Homepage: http://www.scim-im.org/
-Vcs-Git: git://git.debian.org/collab-maint/scim-pinyin.git
-Vcs-Browser: http://git.debian.org/?p=collab-maint/scim-pinyin.git
+Vcs-Git: git://anonscm.debian.org/collab-maint/scim-pinyin.git
+Vcs-Browser: http://anonscm.debian.org/gitweb/?p=collab-maint/scim-pinyin.git
 
 Package: scim-pinyin
 Architecture: any

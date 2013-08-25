@@ -10,10 +10,10 @@ else
 endif
 
 %:
-	dh $@ --with autotools-dev --with quilt
+	dh $@ --with autotools-dev
 
 override_dh_auto_configure:
-	dh_auto_configure -- --disable-skim-support --disable-static
+	dh_auto_configure -- --disable-static
 
 override_dh_auto_install:
 	dh_auto_install
