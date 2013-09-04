@@ -19,7 +19,7 @@ Vcs-Browser: http://anonscm.debian.org/gitweb/?p=collab-maint/scim-pinyin.git
 Package: scim-pinyin
 Architecture: any
 Depends: scim, ${misc:Depends}, ${shlibs:Depends}
-Recommends: im-switch, ttf-arphic-ukai, ttf-arphic-uming
+Recommends: im-switch, fonts-arphic-ukai, fonts-arphic-uming
 Description: smart pinyin IM engine for SCIM platform
  SCIM (Smart Common Input Method) is an input method (IM) platform.
  .

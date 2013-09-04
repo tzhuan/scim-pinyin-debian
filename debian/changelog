@@ -1,3 +1,11 @@
+scim-pinyin (0.5.92-3) unstable; urgency=low
+
+  * Team upload.
+  * Document src/scim_{pinyin_private,stl_map}.h to LGPL-2
+  * Fix fonts recommendations to correct package names
+
+ --  <heroxbd@gentoo.org>  Wed, 04 Sep 2013 13:31:40 +0900
+
 scim-pinyin (0.5.92-2) unstable; urgency=low
 
   * Team upload.
