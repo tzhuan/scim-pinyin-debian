@@ -7,8 +7,9 @@ scim-pinyin (0.5.92-3) unstable; urgency=low
   [ Osamu Aoki ]
   * Update FSF address in copyright.
   * Run wrap-and-sort.
+  * Recommend im-config.
 
- -- Osamu Aoki <osamu@debian.org>  Mon, 16 Sep 2013 07:17:47 +0900
+ -- Osamu Aoki <osamu@debian.org>  Mon, 16 Sep 2013 07:32:05 +0900
 
 scim-pinyin (0.5.92-2) unstable; urgency=low
 
