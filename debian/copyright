@@ -1,4 +1,4 @@
-Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: scim-pinyin
 Upstream-Contact: SCIM Development Team <scim-devel@lists.sourceforge.net>
 Source: http://sourceforge.net/projects/scim/files/scim-pinyin
