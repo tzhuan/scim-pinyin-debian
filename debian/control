@@ -27,6 +27,7 @@ Recommends:
  fonts-arphic-ukai,
  fonts-arphic-uming,
  im-config,
+Multi-Arch: same
 Description: smart pinyin IM engine for SCIM platform
  SCIM (Smart Common Input Method) is an input method (IM) platform.
  .
