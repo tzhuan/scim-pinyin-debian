@@ -5,6 +5,7 @@ scim-pinyin (0.5.92-5) UNRELEASED; urgency=medium
   * debian/copyright: use spaces rather than tabs to start continuation lines.
   * Set debhelper-compat version in Build-Depends.
   * Set upstream metadata fields: Archive, Bug-Database, Bug-Submit.
+  * Avoid explicitly specifying -Wl,--as-needed linker flag.
 
  -- Debian Janitor <janitor@jelmer.uk>  Tue, 29 Nov 2022 10:27:10 -0000
 
