@@ -3,11 +3,11 @@ Upstream-Name: scim-pinyin
 Upstream-Contact: SCIM Development Team <scim-devel@lists.sourceforge.net>
 Source: http://sourceforge.net/projects/scim/files/scim-pinyin
 Comment: This package was debianized by Ming Hua <minghua@rice.edu> on
-	Fri, 30 Apr 2004 14:58:29 -0500.
+ 	Fri, 30 Apr 2004 14:58:29 -0500.
 
 Files: *
 Copyright: 2002-2005, James Su <suzhe@tsinghua.org.cn>
-	   2006-2013, SCIM Development Team
+           2006-2013, SCIM Development Team
 License: GPL-2+
 
 Files: src/scim_pinyin_private.h

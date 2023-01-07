@@ -6,7 +6,7 @@ Uploaders:
  Osamu Aoki <osamu@debian.org>,
  Anthony Fok <foka@debian.org>,
 Build-Depends:
- debhelper (>= 11),
+ debhelper-compat (= 11),
  libgtk-3-dev,
  libltdl-dev,
  libscim-dev (>= 1.4.6),
