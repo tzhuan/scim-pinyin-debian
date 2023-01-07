@@ -1,13 +1,28 @@
-scim-pinyin (0.5.92-5) UNRELEASED; urgency=medium
+scim-pinyin (0.5.92-5) unstable; urgency=medium
 
-  * Update lintian override info format in d/scim-pinyin.lintian-overrides on
-    line 1.
-  * debian/copyright: use spaces rather than tabs to start continuation lines.
+  * Team upload
+
+  [ Janitor ]
+  * Update lintian override info format in
+    d/scim-pinyin.lintian-overrides on line 1.
+  * debian/copyright:
+    - use spaces rather than tabs to start continuation lines.
   * Set debhelper-compat version in Build-Depends.
   * Set upstream metadata fields: Archive, Bug-Database, Bug-Submit.
   * Avoid explicitly specifying -Wl,--as-needed linker flag.
+  * Apply multi-arch hints: scim-pinyin: Add Multi-Arch: same.
 
- -- Debian Janitor <janitor@jelmer.uk>  Tue, 29 Nov 2022 10:27:10 -0000
+  [ Gunnar Hjalmarsson ]
+  * debian/watch:
+    - Try new style in an attempt to avoid weird uscan error.
+  * Use debhelper-compat 13
+  * Bump Standards-Version to 4.6.2
+  * Drop unused Lintian override
+  * Add Rules-Requires-Root field
+  * Update upstream metadata file
+  * Update d/copyright year
+
+ -- Gunnar Hjalmarsson <gunnarhj@debian.org>  Sat, 07 Jan 2023 09:27:40 +0100
 
 scim-pinyin (0.5.92-4) unstable; urgency=medium
 
