@@ -12,7 +12,7 @@ Build-Depends:
  libscim-dev (>= 1.4.6),
  quilt,
  scim-gtk-immodule,
-Standards-Version: 4.2.1
+Standards-Version: 4.6.2
 Homepage: https://github.com/scim-im/scim-pinyin
 Vcs-Git: https://salsa.debian.org/input-method-team/scim-pinyin.git
 Vcs-Browser: https://salsa.debian.org/input-method-team/scim-pinyin
