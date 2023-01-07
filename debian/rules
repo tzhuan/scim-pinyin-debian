@@ -18,9 +18,6 @@ override_dh_auto_install:
 	dh_auto_install
 	find . -name *.la -delete
 
-override_dh_missing:
-	dh_missing --fail-missing
-
 # emtpy rule to prevent shlibs to be created because we use private shared library
 # avoid pkg-has-shlibs-control-file-but-no-actual-shared-libs lintian error
 override_dh_makeshlibs:
