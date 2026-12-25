@@ -1,23 +1,6 @@
 #!/usr/bin/make -f
-# -*- makefile -*-
-# Uncomment this to turn on verbose mode.
-# export DH_VERBOSE=1
 
-# see FEATURE AREAS in dpkg-buildflags(1)
 export DEB_BUILD_MAINT_OPTIONS = hardening=+all
-
-include /usr/share/dpkg/architecture.mk
 
 %:
 	dh $@
-
-override_dh_auto_configure:
-	dh_auto_configure -- --disable-static
-
-override_dh_auto_install:
-	dh_auto_install
-	find . -name *.la -delete
-
-# emtpy rule to prevent shlibs to be created because we use private shared library
-# avoid pkg-has-shlibs-control-file-but-no-actual-shared-libs lintian error
-override_dh_makeshlibs:

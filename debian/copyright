@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: scim-pinyin
 Upstream-Contact: SCIM Development Team <scim-devel@lists.sourceforge.net>
-Source: http://sourceforge.net/projects/scim/files/scim-pinyin
+Source: https://github.com/scim-im/scim-pinyin
 Comment: This package was debianized by Ming Hua <minghua@rice.edu> on
  	Fri, 30 Apr 2004 14:58:29 -0500.
 

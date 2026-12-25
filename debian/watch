@@ -1,2 +1,5 @@
-version=4
-https://qa.debian.org/watch/sf.php/scim scim/@PACKAGE@-(\d+[\d.]*)\.tar\.gz
+Version: 5
+
+Template: Github
+Owner: scim-im
+Project: scim-pinyin
