@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ja\n"
 "Report-Msgid-Bugs-To: James Su <suzhe@tsinghua.org.cn>\n"
-"POT-Creation-Date: 2012-07-15 21:01+0800\n"
+"POT-Creation-Date: 2026-12-25 15:45+0900\n"
 "PO-Revision-Date: 2005-01-09 14:00+0900\n"
 "Last-Translator: Yukiko Bando <ybando@k6.dion.ne.jp>\n"
 "Language-Team: Japanese <ja@li.org>\n"
@@ -38,22 +38,22 @@ msgstr "句読点入力モード。全角/半角に切替えるにはここを�
 msgid "Full/Half Punct"
 msgstr "全角/半角句読点"
 
-#: src/scim_pinyin_imengine.cpp:435 src/scim_pinyin_imengine_setup.cpp:67
+#: src/scim_pinyin_imengine.cpp:434 src/scim_pinyin_imengine_setup.cpp:67
 msgid "Smart Pinyin"
 msgstr "智能ピンイン"
 
-#: src/scim_pinyin_imengine.cpp:550
+#: src/scim_pinyin_imengine.cpp:549
 msgid "Copyright (C) 2002, 2003 James Su <suzhe@tsinghua.org.cn>"
 msgstr "Copyright (C) 2002, 2003 James Su <suzhe@tsinghua.org.cn>"
 
-#: src/scim_pinyin_imengine.cpp:579
+#: src/scim_pinyin_imengine.cpp:578
 msgid "Hot Keys:"
 msgstr "ショートカットキー"
 
-#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
-#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
-#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
-#: src/scim_pinyin_imengine.cpp:592
+#: src/scim_pinyin_imengine.cpp:579 src/scim_pinyin_imengine.cpp:581
+#: src/scim_pinyin_imengine.cpp:583 src/scim_pinyin_imengine.cpp:585
+#: src/scim_pinyin_imengine.cpp:587 src/scim_pinyin_imengine.cpp:589
+#: src/scim_pinyin_imengine.cpp:591
 msgid ""
 "\n"
 "\n"
@@ -63,42 +63,42 @@ msgstr ""
 "\n"
 "  "
 
-#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
-#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
-#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
-#: src/scim_pinyin_imengine.cpp:592
+#: src/scim_pinyin_imengine.cpp:579 src/scim_pinyin_imengine.cpp:581
+#: src/scim_pinyin_imengine.cpp:583 src/scim_pinyin_imengine.cpp:585
+#: src/scim_pinyin_imengine.cpp:587 src/scim_pinyin_imengine.cpp:589
+#: src/scim_pinyin_imengine.cpp:591
 msgid ":\n"
 msgstr ":\n"
 
-#: src/scim_pinyin_imengine.cpp:581
+#: src/scim_pinyin_imengine.cpp:580
 msgid "    Switch between full/half width letter mode."
 msgstr "    全角/半角文字切替"
 
-#: src/scim_pinyin_imengine.cpp:583
+#: src/scim_pinyin_imengine.cpp:582
 msgid "    Switch between full/half width punctuation mode."
 msgstr "    全角/半角句読点切替"
 
-#: src/scim_pinyin_imengine.cpp:585
+#: src/scim_pinyin_imengine.cpp:584
 msgid "    Switch between Simplified/Traditional Chinese mode."
 msgstr "    簡体/繁体中国語切替"
 
-#: src/scim_pinyin_imengine.cpp:587
+#: src/scim_pinyin_imengine.cpp:586
 msgid "    Switch between English/Chinese mode."
 msgstr "    英語/中国語切替"
 
-#: src/scim_pinyin_imengine.cpp:589
+#: src/scim_pinyin_imengine.cpp:588
 msgid "    Page up in lookup table."
 msgstr "    候補ウィンドウで前のページに戻る"
 
-#: src/scim_pinyin_imengine.cpp:591
+#: src/scim_pinyin_imengine.cpp:590
 msgid "    Page down in lookup table."
 msgstr "    候補ウィンドウで次のページに進む"
 
-#: src/scim_pinyin_imengine.cpp:593
+#: src/scim_pinyin_imengine.cpp:592
 msgid "    Disable the selected user created phrase."
 msgstr "    選択したユーザー定義フレーズを無効にする"
 
-#: src/scim_pinyin_imengine.cpp:594
+#: src/scim_pinyin_imengine.cpp:593
 msgid ""
 "\n"
 "\n"
@@ -110,7 +110,7 @@ msgstr ""
 "  Esc:\n"
 "    入力方式をリセット\n"
 
-#: src/scim_pinyin_imengine.cpp:596
+#: src/scim_pinyin_imengine.cpp:595
 msgid ""
 "\n"
 "\n"
@@ -126,7 +126,7 @@ msgstr ""
 "    スペースもしくはリターンキーを押すと入力\n"
 "    した文字列を確定し元の入力モードに戻ります。"
 
-#: src/scim_pinyin_imengine.cpp:600
+#: src/scim_pinyin_imengine.cpp:599
 #, fuzzy
 msgid ""
 "\n"
@@ -314,80 +314,79 @@ msgstr ""
 "選択したユーザ定義フレーズを無効にするキー。変更する\n"
 "場合は右のボタンをクリックして下さい。"
 
-#: src/scim_pinyin_imengine_setup.cpp:408
+#: src/scim_pinyin_imengine_setup.cpp:394
 msgid "Input"
 msgstr "入力"
 
-#: src/scim_pinyin_imengine_setup.cpp:418
+#: src/scim_pinyin_imengine_setup.cpp:402
 msgid "Auto _combine phrase"
 msgstr "フレーズ自動連結(_C)"
 
-#: src/scim_pinyin_imengine_setup.cpp:426
+#: src/scim_pinyin_imengine_setup.cpp:410
 msgid "Auto _fill preedit"
 msgstr "プリエディット自動補完(_F)"
 
-#: src/scim_pinyin_imengine_setup.cpp:434
+#: src/scim_pinyin_imengine_setup.cpp:418
 msgid "_Match longer phrase"
 msgstr "長いフレーズを検索(_M)"
 
-#: src/scim_pinyin_imengine_setup.cpp:442
+#: src/scim_pinyin_imengine_setup.cpp:426
 msgid "Always show lookup _table"
 msgstr "候補ウィンドウを常に表示(_T)"
 
-#: src/scim_pinyin_imengine_setup.cpp:450
+#: src/scim_pinyin_imengine_setup.cpp:434
 msgid "Show all _keys"
 msgstr "入力文字をすべて表示(_K)"
 
-#: src/scim_pinyin_imengine_setup.cpp:458
+#: src/scim_pinyin_imengine_setup.cpp:442
 msgid "_Dynamic adjust"
 msgstr "動的アップデート(_D)"
 
-#: src/scim_pinyin_imengine_setup.cpp:477
+#: src/scim_pinyin_imengine_setup.cpp:454
 msgid "Max _user phrase length:"
 msgstr "ユーザーフレーズの最大文字数(_U):"
 
-#: src/scim_pinyin_imengine_setup.cpp:503
+#: src/scim_pinyin_imengine_setup.cpp:476
 msgid "Max _preedit length:"
 msgstr "プリエディットの最大文字数(_P):"
 
-#: src/scim_pinyin_imengine_setup.cpp:529
+#: src/scim_pinyin_imengine_setup.cpp:498
 msgid "_Smart match level:"
 msgstr "検索精度(_S):"
 
-#: src/scim_pinyin_imengine_setup.cpp:555
+#: src/scim_pinyin_imengine_setup.cpp:520
 msgid "_Burst stack size:"
 msgstr "バーストスタックサイズ(_B):"
 
-#: src/scim_pinyin_imengine_setup.cpp:581
+#: src/scim_pinyin_imengine_setup.cpp:542
 msgid "D_ynamic sensitivity:"
 msgstr "動的アップデート感度(_Y):"
 
-#: src/scim_pinyin_imengine_setup.cpp:607
+#: src/scim_pinyin_imengine_setup.cpp:564
 msgid "Sa_ve period (s):"
 msgstr "保存頻度(秒)(_V):"
 
-#: src/scim_pinyin_imengine_setup.cpp:641
+#: src/scim_pinyin_imengine_setup.cpp:594
 msgid "Save user data in binary _format"
 msgstr "ユーザーデータをバイナリ形式で保存(_F)"
 
-#: src/scim_pinyin_imengine_setup.cpp:664
+#: src/scim_pinyin_imengine_setup.cpp:611
 msgid "Pinyin"
 msgstr "ピンイン"
 
-#: src/scim_pinyin_imengine_setup.cpp:677
+#: src/scim_pinyin_imengine_setup.cpp:620
 msgid "_Use tone"
 msgstr "声調を使用(_U)"
 
-#: src/scim_pinyin_imengine_setup.cpp:682
+#: src/scim_pinyin_imengine_setup.cpp:628
 msgid "Allow incomplete _pinyin"
 msgstr "不完全ピンインを許可(_P)"
 
-#: src/scim_pinyin_imengine_setup.cpp:726
+#: src/scim_pinyin_imengine_setup.cpp:671
 msgid "Keyboard"
 msgstr "キーボード"
 
-#: src/scim_pinyin_imengine_setup.cpp:835
-#: src/scim_pinyin_imengine_setup.cpp:839
+#: src/scim_pinyin_imengine_setup.cpp:779
 #, fuzzy
 msgid ""
 "Store the user pinyin and phrase data in binary format, this will increase "
@@ -396,24 +395,21 @@ msgstr ""
 "このオプションを有効にするとユーザー定義フレーズとピンインがバイナリー形式で"
 "保存され読込が速くなります。"
 
-#: src/scim_pinyin_imengine_setup.cpp:845
-#: src/scim_pinyin_imengine_setup.cpp:848
+#: src/scim_pinyin_imengine_setup.cpp:783
 #, fuzzy
 msgid "Combine inputed phrases into one longer phrase automatically."
 msgstr ""
 "このオプションを有効にすると入力されたフレーズが自動的にひとつの長いフレーズ"
 "に連結されます。"
 
-#: src/scim_pinyin_imengine_setup.cpp:853
-#: src/scim_pinyin_imengine_setup.cpp:857
+#: src/scim_pinyin_imengine_setup.cpp:786
 #, fuzzy
 msgid "Fill the preedit string automatically by a smart matching algorithm."
 msgstr ""
 "このオプションを有効にするとプリエディットが智能検索\n"
 "アルゴリズムによって自動的に補完されます。"
 
-#: src/scim_pinyin_imengine_setup.cpp:863
-#: src/scim_pinyin_imengine_setup.cpp:868
+#: src/scim_pinyin_imengine_setup.cpp:790
 #, fuzzy
 msgid ""
 "Phrases which are longer than the inputed keys can also be matched, this "
@@ -422,16 +418,14 @@ msgstr ""
 "このオプションを有効にすると入力された文字列より長いフレーズも検索の対象とな"
 "ります。\"フレーズ自動連結\"が有効な場合のみ使用できます。"
 
-#: src/scim_pinyin_imengine_setup.cpp:875
-#: src/scim_pinyin_imengine_setup.cpp:879
+#: src/scim_pinyin_imengine_setup.cpp:795
 #, fuzzy
 msgid "Lookup table will be always shown when there are any candidate phrases."
 msgstr ""
 "このオプションを有効にすると候補フレーズがあれば常に候補ウィンドウが表示され"
 "ます。"
 
-#: src/scim_pinyin_imengine_setup.cpp:885
-#: src/scim_pinyin_imengine_setup.cpp:890
+#: src/scim_pinyin_imengine_setup.cpp:799
 #, fuzzy
 msgid ""
 "All inputed keys will be shown, this option is only valid when \"Auto fill "
@@ -440,8 +434,7 @@ msgstr ""
 "このオプションを有効にすると入力された文字がすべて表示されます。\"プリエ"
 "ディット自動補完\"が有効な場合のみ使用できます。"
 
-#: src/scim_pinyin_imengine_setup.cpp:897
-#: src/scim_pinyin_imengine_setup.cpp:903
+#: src/scim_pinyin_imengine_setup.cpp:804
 #, fuzzy
 msgid ""
 "Phrase library will be adjusted dynamically according to the inputed "
@@ -452,8 +445,7 @@ msgstr ""
 "にアップデートされます。更新された部分はユーザーのローカルファイルに保存され"
 "ます。"
 
-#: src/scim_pinyin_imengine_setup.cpp:911
-#: src/scim_pinyin_imengine_setup.cpp:916
+#: src/scim_pinyin_imengine_setup.cpp:810
 #, fuzzy
 msgid ""
 "Maxmium length of the custom phrases created by user. These phrases will be "
@@ -461,14 +453,12 @@ msgid ""
 msgstr ""
 "ユーザー定義フレーズの最大文字数。フレーズは入力の際に自動的に生成されます。"
 
-#: src/scim_pinyin_imengine_setup.cpp:923
-#: src/scim_pinyin_imengine_setup.cpp:926
+#: src/scim_pinyin_imengine_setup.cpp:815
 #, fuzzy
 msgid "Maxmium length of the preedit string."
 msgstr "プリエディットの最大文字数"
 
-#: src/scim_pinyin_imengine_setup.cpp:931
-#: src/scim_pinyin_imengine_setup.cpp:936
+#: src/scim_pinyin_imengine_setup.cpp:818
 #, fuzzy
 msgid ""
 "Level of the smart matching algorithm. The larger the level the more "
@@ -477,8 +467,7 @@ msgstr ""
 "智能検索アルゴリズムの精度。数値が大きいほど正確になりますが検索速度は遅くな"
 "ります。"
 
-#: src/scim_pinyin_imengine_setup.cpp:943
-#: src/scim_pinyin_imengine_setup.cpp:949
+#: src/scim_pinyin_imengine_setup.cpp:823
 #, fuzzy
 msgid ""
 "Size of the burst stack. Newly inputed phrases will be placed onto the burst "
@@ -487,29 +476,25 @@ msgstr ""
 "バーストスタックのサイズ。新しく入力されたフレーズはバースト\n"
 "スタックに保存され他のフレーズより優先的に扱われます。"
 
-#: src/scim_pinyin_imengine_setup.cpp:957
-#: src/scim_pinyin_imengine_setup.cpp:961
+#: src/scim_pinyin_imengine_setup.cpp:829
 #, fuzzy
 msgid ""
 "Sensitivity of the dynamic adjusting algorithm, the higher the more "
 "sensitive."
 msgstr "動的アップデートアルゴリズムの感度。数値が大きほど感度がよくなります。"
 
-#: src/scim_pinyin_imengine_setup.cpp:967
-#: src/scim_pinyin_imengine_setup.cpp:971
+#: src/scim_pinyin_imengine_setup.cpp:833
 #, fuzzy
 msgid "Time period, in seconds, to save the user data."
 msgstr "設定された秒数毎にユーザーデータを自動保存します。"
 
-#: src/scim_pinyin_imengine_setup.cpp:977
-#: src/scim_pinyin_imengine_setup.cpp:981
+#: src/scim_pinyin_imengine_setup.cpp:837
 #, fuzzy
 msgid "Tone information will be used in matching the pinyin key."
 msgstr ""
 "このオプションを有効にすると入力された声調によって絞り込み検索を行ないます。"
 
-#: src/scim_pinyin_imengine_setup.cpp:987
-#: src/scim_pinyin_imengine_setup.cpp:991
+#: src/scim_pinyin_imengine_setup.cpp:841
 #, fuzzy
 msgid ""
 "Pinyin keys which only have the initial part (Sheng Mu) will be allowed. "
@@ -517,8 +502,7 @@ msgstr ""
 "このオプションを有効にするとピンインの最初の\n"
 "一部分だけで検索が開始されます。"
 
-#: src/scim_pinyin_imengine_setup.cpp:997
-#: src/scim_pinyin_imengine_setup.cpp:1002
+#: src/scim_pinyin_imengine_setup.cpp:845
 #, fuzzy
 msgid ""
 "The following options control the ambiguous behaviour of the pinyin matching "

@@ -18,7 +18,7 @@
 #define Uses_STL_MAP
 #define Uses_STL_UTILITY
 #define Uses_STL_IOMANIP
-#define Uscs_C_STRING
+#define Uses_C_STRING
 
 #include <cstring>
 #include <ctime>
@@ -114,10 +114,6 @@ _hex_to_wide_string (const String &str)
 }
 
 class SpecialKeyItemLessThanByKey
-	: public std::binary_function <
-				std::pair <String, String>,
-				std::pair <String, String>,
-				bool>
 {
 public:
 	bool operator () (const std::pair <String, String> & lhs,
@@ -131,10 +127,6 @@ public:
 };
 
 class SpecialKeyItemLessThanByKeyStrictLength
-	: public std::binary_function <
-				std::pair <String, String>,
-				std::pair <String, String>,
-				bool>
 {
 	size_t m_min_len;
 public:
@@ -338,7 +330,7 @@ SpecialTable::get_date (int type) const
 			cur_time.tm_year, cur_time.tm_mon, cur_time.tm_mday);
 		result = String (buf);
 	} else if (type <= 4) {
-		const char ** numbers;
+		const char ** numbers = __chinese_number_little_simp;
 		switch (type) {
 			case 1: numbers = __chinese_number_little_simp; break;
 			case 2: numbers = __chinese_number_little_trad; break;
