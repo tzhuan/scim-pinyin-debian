@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: de\n"
 "Report-Msgid-Bugs-To: James Su <suzhe@tsinghua.org.cn>\n"
-"POT-Creation-Date: 2012-07-15 21:01+0800\n"
+"POT-Creation-Date: 2026-12-25 15:45+0900\n"
 "PO-Revision-Date: 2005-06-25 14:31+0200\n"
 "Last-Translator: Jan Hefti <j.hefti@chinaboard.de>\n"
 "Language-Team: German <scim-devel@lists.sourceforge.net>\n"
@@ -49,22 +49,22 @@ msgstr ""
 msgid "Full/Half Punct"
 msgstr "Satzzeichen in voller/halber Breite"
 
-#: src/scim_pinyin_imengine.cpp:435 src/scim_pinyin_imengine_setup.cpp:67
+#: src/scim_pinyin_imengine.cpp:434 src/scim_pinyin_imengine_setup.cpp:67
 msgid "Smart Pinyin"
 msgstr "Intelligentes Pinyin"
 
-#: src/scim_pinyin_imengine.cpp:550
+#: src/scim_pinyin_imengine.cpp:549
 msgid "Copyright (C) 2002, 2003 James Su <suzhe@tsinghua.org.cn>"
 msgstr "Copyright (c) 2002, 2003 James Su <suzhe@tsinghua.org.cn>"
 
-#: src/scim_pinyin_imengine.cpp:579
+#: src/scim_pinyin_imengine.cpp:578
 msgid "Hot Keys:"
 msgstr "Tastenkürzel:"
 
-#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
-#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
-#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
-#: src/scim_pinyin_imengine.cpp:592
+#: src/scim_pinyin_imengine.cpp:579 src/scim_pinyin_imengine.cpp:581
+#: src/scim_pinyin_imengine.cpp:583 src/scim_pinyin_imengine.cpp:585
+#: src/scim_pinyin_imengine.cpp:587 src/scim_pinyin_imengine.cpp:589
+#: src/scim_pinyin_imengine.cpp:591
 msgid ""
 "\n"
 "\n"
@@ -74,46 +74,46 @@ msgstr ""
 "\n"
 "  "
 
-#: src/scim_pinyin_imengine.cpp:580 src/scim_pinyin_imengine.cpp:582
-#: src/scim_pinyin_imengine.cpp:584 src/scim_pinyin_imengine.cpp:586
-#: src/scim_pinyin_imengine.cpp:588 src/scim_pinyin_imengine.cpp:590
-#: src/scim_pinyin_imengine.cpp:592
+#: src/scim_pinyin_imengine.cpp:579 src/scim_pinyin_imengine.cpp:581
+#: src/scim_pinyin_imengine.cpp:583 src/scim_pinyin_imengine.cpp:585
+#: src/scim_pinyin_imengine.cpp:587 src/scim_pinyin_imengine.cpp:589
+#: src/scim_pinyin_imengine.cpp:591
 msgid ":\n"
 msgstr ":\n"
 
-#: src/scim_pinyin_imengine.cpp:581
+#: src/scim_pinyin_imengine.cpp:580
 msgid "    Switch between full/half width letter mode."
 msgstr ""
 "    Umschalten zwischen der Eingabe von Buchstaben mit halber/voller Breite."
 
-#: src/scim_pinyin_imengine.cpp:583
+#: src/scim_pinyin_imengine.cpp:582
 msgid "    Switch between full/half width punctuation mode."
 msgstr ""
 "    Umschalten zwischen der Eingabe von Satzzeichen mit halber/voller Breite."
 
-#: src/scim_pinyin_imengine.cpp:585
+#: src/scim_pinyin_imengine.cpp:584
 msgid "    Switch between Simplified/Traditional Chinese mode."
 msgstr ""
 "    Umschalten zwischen den Modi für vereinfachtes und traditionelles "
 "Chinesisch."
 
-#: src/scim_pinyin_imengine.cpp:587
+#: src/scim_pinyin_imengine.cpp:586
 msgid "    Switch between English/Chinese mode."
 msgstr "    Umschalten zwischen der Eingabe von Deutsch und Chinesisch."
 
-#: src/scim_pinyin_imengine.cpp:589
+#: src/scim_pinyin_imengine.cpp:588
 msgid "    Page up in lookup table."
 msgstr "    Seite vor in der Auswahlliste."
 
-#: src/scim_pinyin_imengine.cpp:591
+#: src/scim_pinyin_imengine.cpp:590
 msgid "    Page down in lookup table."
 msgstr "    Seite zurück in der Auswahlliste."
 
-#: src/scim_pinyin_imengine.cpp:593
+#: src/scim_pinyin_imengine.cpp:592
 msgid "    Disable the selected user created phrase."
 msgstr "    Ausgewählten benutzerdefinierten Ausdruck deaktivieren."
 
-#: src/scim_pinyin_imengine.cpp:594
+#: src/scim_pinyin_imengine.cpp:593
 msgid ""
 "\n"
 "\n"
@@ -125,7 +125,7 @@ msgstr ""
 "  Esc:\n"
 "    Eingabemethode zurücksetzen.\n"
 
-#: src/scim_pinyin_imengine.cpp:596
+#: src/scim_pinyin_imengine.cpp:595
 msgid ""
 "\n"
 "\n"
@@ -141,7 +141,7 @@ msgstr ""
 "    Drücken Sie die Leertaste oder Enter, um die eingegebene\n"
 "    Zeichenkette zu übernehmen und den Modus zu verlassen."
 
-#: src/scim_pinyin_imengine.cpp:600
+#: src/scim_pinyin_imengine.cpp:599
 #, fuzzy
 msgid ""
 "\n"
@@ -331,80 +331,79 @@ msgstr ""
 "Die Tastenkombinationen, mit denen der derzeit gewählte benutzerdefinierte "
 "Ausdruck deaktiviert wird. Klicken Sie zum Ändern auf den rechten Knopf."
 
-#: src/scim_pinyin_imengine_setup.cpp:408
+#: src/scim_pinyin_imengine_setup.cpp:394
 msgid "Input"
 msgstr "Eingabe"
 
-#: src/scim_pinyin_imengine_setup.cpp:418
+#: src/scim_pinyin_imengine_setup.cpp:402
 msgid "Auto _combine phrase"
 msgstr "Ausdrücke automatisch _zusammenziehen"
 
-#: src/scim_pinyin_imengine_setup.cpp:426
+#: src/scim_pinyin_imengine_setup.cpp:410
 msgid "Auto _fill preedit"
 msgstr "Automatisch _vervollständigen"
 
-#: src/scim_pinyin_imengine_setup.cpp:434
+#: src/scim_pinyin_imengine_setup.cpp:418
 msgid "_Match longer phrase"
 msgstr "_Längere Ausdrücke wählen"
 
-#: src/scim_pinyin_imengine_setup.cpp:442
+#: src/scim_pinyin_imengine_setup.cpp:426
 msgid "Always show lookup _table"
 msgstr "_Auswahlliste immer anzeigen"
 
-#: src/scim_pinyin_imengine_setup.cpp:450
+#: src/scim_pinyin_imengine_setup.cpp:434
 msgid "Show all _keys"
 msgstr "Alle _Tastenkombinationen anzeigen"
 
-#: src/scim_pinyin_imengine_setup.cpp:458
+#: src/scim_pinyin_imengine_setup.cpp:442
 msgid "_Dynamic adjust"
 msgstr "_Dynamische Anpassung"
 
-#: src/scim_pinyin_imengine_setup.cpp:477
+#: src/scim_pinyin_imengine_setup.cpp:454
 msgid "Max _user phrase length:"
 msgstr "Maximale Länge eigener _Ausdrücke:"
 
-#: src/scim_pinyin_imengine_setup.cpp:503
+#: src/scim_pinyin_imengine_setup.cpp:476
 msgid "Max _preedit length:"
 msgstr "Maximale Länge im _Eingabefenster:"
 
-#: src/scim_pinyin_imengine_setup.cpp:529
+#: src/scim_pinyin_imengine_setup.cpp:498
 msgid "_Smart match level:"
 msgstr "Grad des _intelligenten Vergleichs:"
 
-#: src/scim_pinyin_imengine_setup.cpp:555
+#: src/scim_pinyin_imengine_setup.cpp:520
 msgid "_Burst stack size:"
 msgstr "Größe des _Zwischenspeichers:"
 
-#: src/scim_pinyin_imengine_setup.cpp:581
+#: src/scim_pinyin_imengine_setup.cpp:542
 msgid "D_ynamic sensitivity:"
 msgstr "D_ynamische Empfindlichkeit:"
 
-#: src/scim_pinyin_imengine_setup.cpp:607
+#: src/scim_pinyin_imengine_setup.cpp:564
 msgid "Sa_ve period (s):"
 msgstr "_Speicherintervall (in Sekunden):"
 
-#: src/scim_pinyin_imengine_setup.cpp:641
+#: src/scim_pinyin_imengine_setup.cpp:594
 msgid "Save user data in binary _format"
 msgstr "Benutzerdaten im _Binärformat speichern"
 
-#: src/scim_pinyin_imengine_setup.cpp:664
+#: src/scim_pinyin_imengine_setup.cpp:611
 msgid "Pinyin"
 msgstr "Pinyin"
 
-#: src/scim_pinyin_imengine_setup.cpp:677
+#: src/scim_pinyin_imengine_setup.cpp:620
 msgid "_Use tone"
 msgstr "_Töne verwenden"
 
-#: src/scim_pinyin_imengine_setup.cpp:682
+#: src/scim_pinyin_imengine_setup.cpp:628
 msgid "Allow incomplete _pinyin"
 msgstr "_Unvollständiges Pinyin erlauben"
 
-#: src/scim_pinyin_imengine_setup.cpp:726
+#: src/scim_pinyin_imengine_setup.cpp:671
 msgid "Keyboard"
 msgstr "Tastatur"
 
-#: src/scim_pinyin_imengine_setup.cpp:835
-#: src/scim_pinyin_imengine_setup.cpp:839
+#: src/scim_pinyin_imengine_setup.cpp:779
 #, fuzzy
 msgid ""
 "Store the user pinyin and phrase data in binary format, this will increase "
@@ -414,24 +413,21 @@ msgstr ""
 "benutzerdefinierten Ausdrücke im Binärformat gespeichert. Dadurch erhöht "
 "sich die Ladegeschwindigkeit."
 
-#: src/scim_pinyin_imengine_setup.cpp:845
-#: src/scim_pinyin_imengine_setup.cpp:848
+#: src/scim_pinyin_imengine_setup.cpp:783
 #, fuzzy
 msgid "Combine inputed phrases into one longer phrase automatically."
 msgstr ""
 "Wenn diese Option gewählt ist, werden die eingegebenen Ausdrücke automatisch "
 "zu einem längeren Ausdruck zusammengezogen."
 
-#: src/scim_pinyin_imengine_setup.cpp:853
-#: src/scim_pinyin_imengine_setup.cpp:857
+#: src/scim_pinyin_imengine_setup.cpp:786
 #, fuzzy
 msgid "Fill the preedit string automatically by a smart matching algorithm."
 msgstr ""
 "Wenn diese Option gewählt ist, wird eine unvollständige Zeichenkette durch "
 "einen intelligenten Algorithmus automatisch vervollständigt."
 
-#: src/scim_pinyin_imengine_setup.cpp:863
-#: src/scim_pinyin_imengine_setup.cpp:868
+#: src/scim_pinyin_imengine_setup.cpp:790
 #, fuzzy
 msgid ""
 "Phrases which are longer than the inputed keys can also be matched, this "
@@ -441,16 +437,14 @@ msgstr ""
 "länger als die bisher eingegebene Zeichenkette sind. Diese Option ist nur "
 "verfügbar, wenn »Ausdrücke automatisch zusammenziehen« aktiviert ist."
 
-#: src/scim_pinyin_imengine_setup.cpp:875
-#: src/scim_pinyin_imengine_setup.cpp:879
+#: src/scim_pinyin_imengine_setup.cpp:795
 #, fuzzy
 msgid "Lookup table will be always shown when there are any candidate phrases."
 msgstr ""
 "Wenn diese Option gewählt ist, wird die Auswahlliste immer angezeigt, "
 "solange mindestens ein Ausdruck zur Auswahl steht."
 
-#: src/scim_pinyin_imengine_setup.cpp:885
-#: src/scim_pinyin_imengine_setup.cpp:890
+#: src/scim_pinyin_imengine_setup.cpp:799
 #, fuzzy
 msgid ""
 "All inputed keys will be shown, this option is only valid when \"Auto fill "
@@ -460,8 +454,7 @@ msgstr ""
 "Diese Option ist nur verfügbar, wenn »Automatisch vervollständigen« "
 "aktiviert ist."
 
-#: src/scim_pinyin_imengine_setup.cpp:897
-#: src/scim_pinyin_imengine_setup.cpp:903
+#: src/scim_pinyin_imengine_setup.cpp:804
 #, fuzzy
 msgid ""
 "Phrase library will be adjusted dynamically according to the inputed "
@@ -472,8 +465,7 @@ msgstr ""
 "eingegebenen Ausdrücke aktualisiert. Der geänderte Teil der Bibliothek wird "
 "in lokale Dateien gespeichert, die dem Benutzer gehören."
 
-#: src/scim_pinyin_imengine_setup.cpp:911
-#: src/scim_pinyin_imengine_setup.cpp:916
+#: src/scim_pinyin_imengine_setup.cpp:810
 #, fuzzy
 msgid ""
 "Maxmium length of the custom phrases created by user. These phrases will be "
@@ -482,15 +474,13 @@ msgstr ""
 "Die maximale Länge für benutzerdefinierte Ausdrücke. Diese Ausdrücke werden "
 "automatisch erzeugt, wenn der Benutzer Text eingibt."
 
-#: src/scim_pinyin_imengine_setup.cpp:923
-#: src/scim_pinyin_imengine_setup.cpp:926
+#: src/scim_pinyin_imengine_setup.cpp:815
 #, fuzzy
 msgid "Maxmium length of the preedit string."
 msgstr ""
 "Die maximale Länge der eingegebenen Zeichenkette vor der Konvertierung."
 
-#: src/scim_pinyin_imengine_setup.cpp:931
-#: src/scim_pinyin_imengine_setup.cpp:936
+#: src/scim_pinyin_imengine_setup.cpp:818
 #, fuzzy
 msgid ""
 "Level of the smart matching algorithm. The larger the level the more "
@@ -499,8 +489,7 @@ msgstr ""
 "Die Stufe, auf der der intelligente Auswahlalgorithmus arbeitet. Je höher "
 "desto genauer, aber auch langsamer."
 
-#: src/scim_pinyin_imengine_setup.cpp:943
-#: src/scim_pinyin_imengine_setup.cpp:949
+#: src/scim_pinyin_imengine_setup.cpp:823
 #, fuzzy
 msgid ""
 "Size of the burst stack. Newly inputed phrases will be placed onto the burst "
@@ -510,8 +499,7 @@ msgstr ""
 "Zwischenspeicher gespeichert. Die Ausdrücke im Zwischenspeicher haben eine "
 "höhere Priorität als andere Ausdrücke."
 
-#: src/scim_pinyin_imengine_setup.cpp:957
-#: src/scim_pinyin_imengine_setup.cpp:961
+#: src/scim_pinyin_imengine_setup.cpp:829
 #, fuzzy
 msgid ""
 "Sensitivity of the dynamic adjusting algorithm, the higher the more "
@@ -520,23 +508,20 @@ msgstr ""
 "Die Empfindlichkeit des dynamischen Anpassungsalgorithmus. Je höher der Wert "
 "ist, desto empfindlicher ist die Anpassung."
 
-#: src/scim_pinyin_imengine_setup.cpp:967
-#: src/scim_pinyin_imengine_setup.cpp:971
+#: src/scim_pinyin_imengine_setup.cpp:833
 #, fuzzy
 msgid "Time period, in seconds, to save the user data."
 msgstr ""
 "Das Intervall, in dem die Benutzerdaten gespeichert werden, in Sekunden."
 
-#: src/scim_pinyin_imengine_setup.cpp:977
-#: src/scim_pinyin_imengine_setup.cpp:981
+#: src/scim_pinyin_imengine_setup.cpp:837
 #, fuzzy
 msgid "Tone information will be used in matching the pinyin key."
 msgstr ""
 "Wenn diese Option gewählt ist, werden die Informationen über Töne genutzt, "
 "um die Pinyin-Daten zu interpretieren."
 
-#: src/scim_pinyin_imengine_setup.cpp:987
-#: src/scim_pinyin_imengine_setup.cpp:991
+#: src/scim_pinyin_imengine_setup.cpp:841
 #, fuzzy
 msgid ""
 "Pinyin keys which only have the initial part (Sheng Mu) will be allowed. "
@@ -544,8 +529,7 @@ msgstr ""
 "Wenn diese Option gewählt ist, ist es erlaubt, nur den Anlaut einer Silbe "
 "(Sheng Mu) in Pinyin einzugeben."
 
-#: src/scim_pinyin_imengine_setup.cpp:997
-#: src/scim_pinyin_imengine_setup.cpp:1002
+#: src/scim_pinyin_imengine_setup.cpp:845
 #, fuzzy
 msgid ""
 "The following options control the ambiguous behaviour of the pinyin matching "

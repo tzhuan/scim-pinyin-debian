@@ -1,6 +1,5 @@
 %define nam             scim-pinyin
-%define ver             0.5.92
-%define skim            
+%define ver             1.0.0
 %define rel             1
 
 Summary:        Smart Pinyin IMEngine for Smart Common Input Method platform
@@ -17,29 +16,16 @@ Source0:        %{name}-%{version}.tar.gz
 
 PreReq:         /sbin/ldconfig, /bin/sh
 
-Requires:	scim >= 1.2.0
-BuildRequires:  scim-devel >= 1.2.0
+Requires:	scim >= 1.5.0
+BuildRequires:  scim-devel >= 1.5.0
 
-Requires:	gtk2 >= 2.0.0
-BuildRequires:	gtk2-devel >= 2.0.0
+Requires:	gtk4
+BuildRequires:	gtk4-devel
 
-%if %{skim}
-BuildRequires:	skim-devel >= 1.2.0
-%endif
 
 %description
 This package includes Simplified Chinese Smart Pinyin IMEngine for SCIM.
 
-%if %{skim}
-%package skim
-Summary:        Skim support for Smart Pinyin IMEngine
-Group:          System/I18n/Chinese
-Requires:	%{name} = %{version}
-Requires:	skim >= 1.2.0
-
-%description skim
-This package includes Skim support for Simplified Chinese Smart Pinyin IMEngine.
-%endif
 
 %changelog
 * Thu Jan 06 2005 James Su <suzhe@tsinghua.org.cn>
@@ -76,12 +62,9 @@ make
 
 make DESTDIR=${RPM_BUILD_ROOT} install
 
-rm -f $RPM_BUILD_ROOT//usr/lib/x86_64-linux-gnu/scim-1.0/1.4.0/IMEngine/*.{a,la}
-rm -f $RPM_BUILD_ROOT//usr/lib/x86_64-linux-gnu/scim-1.0/1.4.0/SetupUI/*.{a,la}
+rm -f $RPM_BUILD_ROOT//usr/lib/x86_64-linux-gnu/scim-1.0/1.5.0/IMEngine/*.{a,la}
+rm -f $RPM_BUILD_ROOT//usr/lib/x86_64-linux-gnu/scim-1.0/1.5.0/SetupUI/*.{a,la}
 
-%if %{skim}
-rm -f $RPM_BUILD_ROOT//lib/kde*/*.{a,la}
-%endif
 
 %clean
 [ -n "$RPM_BUILD_ROOT" -a "$RPM_BUILD_ROOT" != / ] && rm -rf $RPM_BUILD_ROOT
@@ -89,19 +72,10 @@ rm -f $RPM_BUILD_ROOT//lib/kde*/*.{a,la}
 %files
 %defattr(-, root, root)
 %doc AUTHORS COPYING NEWS README ChangeLog
-/usr/lib/x86_64-linux-gnu/scim-1.0/1.4.0/IMEngine/pinyin.so
-/usr/lib/x86_64-linux-gnu/scim-1.0/1.4.0/SetupUI/pinyin-imengine-setup.so
+/usr/lib/x86_64-linux-gnu/scim-1.0/1.5.0/IMEngine/pinyin.so
+/usr/lib/x86_64-linux-gnu/scim-1.0/1.5.0/SetupUI/pinyin-imengine-setup.so
 /usr/share/scim/pinyin/*
 /usr/share/scim/icons/smart-pinyin.png
 %{_datadir}/locale/*/LC_MESSAGES/scim-pinyin.mo
 
-%if %{skim}
-%files skim
-%defattr(-, root, root)
-/lib/kde*/*.so
-/share/apps/skim/pics/smart-pinyin.png
-/share/config.kcfg/smartpinyin.kcfg
-/share/locale/*/LC_MESSAGES/skim-scim-pinyin.mo
-/share/services/skimconfiguredialog/skimplugin_scim_smartpinyin_config.desktop
-%endif
 

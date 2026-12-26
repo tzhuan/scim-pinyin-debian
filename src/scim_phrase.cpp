@@ -18,6 +18,7 @@
 #define Uses_STL_UTILITY
 #define Uses_STL_IOMANIP
 #define Uses_C_STDIO
+#define Uses_C_STRING
 #define Uses_SCIM_UTILITY
 #define Uses_SCIM_SERVER
 #define Uses_SCIM_ICONV
@@ -796,7 +797,7 @@ PhraseLib::get_phrase_relation (const Phrase & first, const Phrase & second, boo
 		PhraseRelationMap::const_iterator it =
 			m_phrase_relation_map.find (
 				std::make_pair (lhs.get_phrase_offset (), rhs.get_phrase_offset ()));
-		if (it != m_phrase_relation_map.end ());
+		if (it != m_phrase_relation_map.end ())
 			return it->second;
 	}
 
