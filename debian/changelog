@@ -1,4 +1,4 @@
-scim-pinyin (1.0.0-1) UNRELEASED; urgency=medium
+scim-pinyin (1.0.0-1) unstable; urgency=medium
 
   * Team upload.
   * New upstream release.
@@ -14,7 +14,7 @@ scim-pinyin (1.0.0-1) UNRELEASED; urgency=medium
   * README.Debian: drop the obsolete skim note, and update how to open
     scim-setup.
 
- -- Tz-Huan Huang <tzhuan@gmail.com>  Fri, 25 Dec 2026 22:50:00 +0900
+ -- Tz-Huan Huang <tzhuan@gmail.com>  Sun, 27 Dec 2026 10:32:18 +0900
 
 scim-pinyin (0.5.92-6) unstable; urgency=medium
 
