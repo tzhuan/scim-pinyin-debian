@@ -1,6 +1,5 @@
 Source: scim-pinyin
 Section: utils
-Priority: optional
 Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>
 Uploaders:
  Osamu Aoki <osamu@debian.org>,

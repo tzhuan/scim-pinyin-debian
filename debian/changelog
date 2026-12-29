@@ -11,10 +11,18 @@ scim-pinyin (1.0.0-1) unstable; urgency=medium
   * Simplify debian/rules: upstream no longer installs .la files.
   * Update debian/watch for the GitHub releases, and point
     debian/upstream/metadata and debian/copyright to GitHub.
-  * README.Debian: drop the obsolete skim note, and update how to open
-    scim-setup.
+  * README.Debian: drop the obsolete skim note, update how to open
+    scim-setup, fix the path of scim's README.Debian, and describe the
+    tone keys correctly (1-5, candidates then on 6-0).
+  * d/copyright:
+    - Add the po/*.po holders and translators, the autotools and gettext
+      files (FSFUL, FSFULLR, FSFULLRWD, FSFAP, GPL with Autoconf or
+      Libtool exception, X11), and pkg.m4 in aclocal.m4.
+    - Use the GPL-2+ grant text; note that the sources state no GPL
+      version.  Update Upstream-Contact and the packaging holders.
+  * Drop the default Priority field (Policy 4.7.3).
 
- -- Tz-Huan Huang <tzhuan@gmail.com>  Sun, 27 Dec 2026 10:32:18 +0900
+ -- Tz-Huan Huang <tzhuan@gmail.com>  Wed, 30 Dec 2026 14:40:05 +0900
 
 scim-pinyin (0.5.92-6) unstable; urgency=medium
 
