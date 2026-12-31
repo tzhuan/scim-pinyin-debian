@@ -1,5 +1,5 @@
 Version: 5
 
-Template: Github
-Owner: scim-im
-Project: scim-pinyin
+Source: https://api.github.com/repos/scim-im/scim-pinyin/releases
+Matching-Pattern: https://github.com/scim-im/scim-pinyin/releases/download/[^/]+/scim-pinyin-@ANY_VERSION@\.tar\.xz
+Searchmode: plain
